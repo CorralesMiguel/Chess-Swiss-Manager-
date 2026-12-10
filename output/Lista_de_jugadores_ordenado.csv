@@ -1,0 +1,257 @@
+nombres,apellidos,federacion,elo,sexo,anio_nacimiento
+Magnus,Carlsen,NOR,2823,M,1990
+Hikaru,Nakamura,USA,2792,M,1987
+Fabiano,Caruana,USA,2783,M,1992
+Javokhir,Sindarov,UZB,2782,M,2005
+Nodirbek,Abdusattorov,UZB,2772,M,2004
+Wesley,So,USA,2771,M,1993
+Rameshbabu,Praggnanandhaa,IND,2763,M,2005
+Yi,Wei,CHN,2761,M,1999
+Vincent,Keymer,GER,2761,M,2004
+Alireza,Firouzja,FRA,2757,M,2003
+Anish,Giri,NED,2747,M,1994
+Arjun,Erigaisi,IND,2746,M,2003
+Jan-Krzysztof,Duda,POL,2741,M,1998
+Viswanathan,Anand,IND,2739,M,1969
+Leinier,Dominguez Perez,USA,2732,M,1983
+Quang Liem,Le,VIE,2732,M,1991
+Liren,Ding,CHN,2723,M,1992
+Sarin,Nihal,IND,2720,M,2004
+M. Amin,Tabatabaei,IRI,2720,M,2001
+Yagiz Kaan,Erdogmus,TUR,2719,M,2011
+Ian,Nepomniachtchi,RUS,2719,M,1990
+Levon,Aronian,USA,2719,M,1982
+Richard,Rapport,HUN,2718,M,1996
+Jorden,Van Foreest,NED,2715,M,1999
+Dmitry,Andreikin,FID,2714,M,1990
+Dommaraju,Gukesh,IND,2710,M,2006
+Shakhriyar,Mamedyarov,AZE,2709,M,1985
+Maxime,Vachier-Lagrave,FRA,2707,M,1990
+Parham,Maghsoodloo,IRI,2705,M,2000
+Yangyi,Yu,CHN,2705,M,1994
+Nodirbek,Yakubboev,UZB,2701,M,2002
+Hans Moke,Niemann,USA,2697,M,2003
+Veselin,Topalov,BUL,2695,M,1975
+Hao,Wang,CHN,2694,M,1989
+Santosh Gujrathi,Vidit,IND,2693,M,1994
+Aydin,Suleymanli,AZE,2692,M,2005
+Vladimir,Fedoseev,SLO,2691,M,1995
+Teimour,Radjabov,AZE,2689,M,1987
+Awonder,Liang,USA,2685,M,2003
+Samuel,Sevian,USA,2684,M,2000
+Andrey,Esipenko,RUS,2683,M,2002
+Venkatesh,Pranav,IND,2679,M,2006
+Alexey,Sarana,SRB,2679,M,2000
+Chithambaram,Aravindh,IND,2673,M,1999
+Munirethinam,Pranesh,IND,2673,M,2006
+Matthias,Bluebaum,GER,2671,M,1997
+Jeffery,Xiong,USA,2671,M,2000
+Haik M.,Martirosyan,ARM,2669,M,2000
+Pavel,Eljanov,UKR,2665,M,1983
+David W L,Howell,ENG,2665,M,1990
+Volodar,Murzin,FID,2663,M,2006
+Peter,Leko,HUN,2663,M,1979
+Nikita,Vitiugov,ENG,2663,M,1987
+Mahammad,Muradli,AZE,2662,M,2003
+Bogdan-Daniel,Deac,ROU,2661,M,2001
+David,Anton Guijarro,ESP,2661,M,1995
+Pentala,Harikrishna,IND,2659,M,1986
+Murali,Karthikeyan,IND,2658,M,1999
+Frederik,Svane,GER,2657,M,2004
+Grigoriy,Oparin,USA,2656,M,1997
+Rustam,Kasimdzhanov,UZB,2655,M,1979
+Jose Eduardo,Martinez Alcantara,MEX,2654,M,1999
+Radoslaw,Wojtaszek,POL,2654,M,1987
+Alexander,Morozevich,RUS,2654,M,1977
+Daniil,Dubov,RUS,2654,M,1996
+Vladislav,Artemiev,RUS,2653,M,1998
+Alexander,Grischuk,RUS,2652,M,1983
+Nils,Grandelius,SWE,2651,M,1993
+Xiangzhi,Bu,CHN,2650,M,1985
+Ray,Robson,USA,2649,M,1994
+Shant,Sargsyan,ARM,2648,M,2002
+Maxim,Matlakov,RUS,2647,M,1991
+Samuel,Shankland,USA,2646,M,1991
+Rasmus,Svane,GER,2645,M,1997
+Ivan,Saric,CRO,2644,M,1990
+Ruslan,Ponomariov,UKR,2643,M,1983
+Anton,Korobov,UKR,2642,M,1985
+Etienne,Bacrot,FRA,2641,M,1983
+Jonas Buhl,Bjerre,DEN,2640,M,2004
+Francisco,Vallejo Pons,ESP,2639,M,1982
+Gabriel,Sargissian,ARM,2638,M,1983
+Alexander,Donchenko,GER,2637,M,1998
+Ediz,Gurel,TUR,2636,M,2008
+Max,Warmerdam,NED,2635,M,2000
+Abhimanyu,Mishra,USA,2634,M,2009
+S.L.,Narayanan,IND,2633,M,1998
+Raunak,Sadhwani,IND,2632,M,2005
+Vasyl,Ivanchuk,UKR,2631,M,1969
+Gata,Kamsky,USA,2630,M,1974
+Boris,Gelfand,ISR,2629,M,1968
+Alexei,Shirov,ESP,2628,M,1972
+Michael,Adams,ENG,2627,M,1971
+Jules,Moussard,FRA,2626,M,1995
+Laurent,Fressinet,FRA,2625,M,1981
+Erwin,L'Ami,NED,2624,M,1985
+Benjamin,Gledura,HUN,2623,M,1999
+Aryan,Tari,NOR,2622,M,1999
+Johan-Sebastian,Christiansen,NOR,2621,M,1998
+Bardiya,Daneshvar,IRI,2620,M,2006
+Pouya,Idani,IRI,2619,M,1995
+Rauf,Mamedov,AZE,2618,M,1988
+Nijat,Abasov,AZE,2617,M,1995
+Gadir,Guseinov,AZE,2616,M,1986
+Vasif,Durarbayli,AZE,2615,M,1992
+Eltaj,Safarli,AZE,2614,M,1992
+Shamsiddin,Vokhidov,UZB,2613,M,2002
+Jakhongir,Vakhidov,UZB,2612,M,1995
+Mukhammadzokhid,Suyarov,UZB,2611,M,2009
+Baadur,Jobava,GEO,2610,M,1983
+Ivan,Cheparinov,BUL,2609,M,1986
+Arkadi,Naiditsch,BUL,2608,M,1985
+Kirill,Shevchenko,ROU,2607,M,2002
+Constantin,Lupulescu,ROU,2606,M,1984
+Mircea-Emilian,Parligras,ROU,2605,M,1980
+David,Navara,CZE,2604,M,1985
+Thai Dai Van,Nguyen,CZE,2603,M,2001
+Viktor,Laznicka,CZE,2602,M,1988
+Kacper,Piorun,POL,2601,M,1991
+Mateusz,Bartel,POL,2600,M,1985
+Pawel,Teclaf,POL,2599,M,2003
+Szymon,Gumularz,POL,2598,M,2001
+Dmitrij,Kollars,GER,2597,M,1999
+Yifan,Hou,CHN,2596,F,1994
+Niclas,Huschenbeth,GER,2596,M,1992
+Liviu-Dieter,Nisipeanu,ROU,2595,M,1976
+Daniel,Fridman,GER,2594,M,1976
+Georg,Meier,URU,2593,M,1987
+Andres,Rodriguez Vila,URU,2592,M,1973
+Sandro,Mareco,ARG,2591,M,1987
+Alan,Pichot,ESP,2590,M,1998
+Fernando,Peralta,ARG,2589,M,1979
+Diego,Flores,ARG,2588,M,1982
+Faustino,Oro,ARG,2587,M,2013
+Alexandr,Fier,BRA,2586,M,1988
+Luis Paulo,Supi,BRA,2585,M,1996
+Krikor Sevag,Mekhitarian,BRA,2584,M,1986
+Cristobal,Henriquez Villagra,CHI,2583,M,1996
+Rodrigo,Vasquez Schroeder,CHI,2582,M,1969
+Julio,Granda Zuniga,PER,2581,M,1967
+Jorge,Cori,PER,2580,M,1995
+Emilio,Cordova,PER,2579,M,1991
+Cristhian,Cruz,PER,2578,M,1992
+Jaime,Santos Latasa,ESP,2577,M,1996
+Miguel,Illescas Cordoba,ESP,2576,M,1965
+Eduardo,Iturrizaga Bonelli,ESP,2575,M,1989
+Daniil,Yuffa,ESP,2574,M,1997
+Maksim,Chigaev,ESP,2573,M,1996
+Manuel,Leon Hoyos,MEX,2572,M,1989
+Gilberto,Hernandez Guerrero,MEX,2571,M,1970
+Juan Carlos,Gonzalez Zamora,MEX,2570,M,1968
+Carlos Daniel,Albornoz Cabrera,CUB,2569,M,2000
+Luis Ernesto,Quesada Perez,CUB,2568,M,1999
+Yasser,Quesada Perez,CUB,2567,M,1992
+Omar,Almeida Quintana,CUB,2566,M,1981
+Lazaro,Bruzon Batista,USA,2565,M,1982
+Yuniesky,Quesada Perez,USA,2564,M,1984
+Neuris,Delgado Ramirez,PAR,2563,M,1981
+Axel,Bachmann,PAR,2562,M,1989
+Jose Fernando,Cubas,PAR,2561,M,1981
+Sergio,Barrientos,COL,2560,M,1986
+Jiner,Zhu,CHN,2559,F,2002
+Santiago,Avila Pavas,COL,2559,M,2004
+Esteban,Valderrama Quiceno,COL,2558,M,1993
+Joshua,Ruiz Castillo,COL,2557,M,1997
+Cristhian Camilo,Rios,COL,2556,M,1993
+Alonso,Zapata,COL,2555,M,1958
+Roberto,Garcia Pantoja,COL,2554,M,1992
+Sebastian Felipe,Sanchez,COL,2553,M,1989
+Wenjun,Ju,CHN,2553,F,1991
+Tingjie,Lei,CHN,2552,F,1997
+Jaime,Cuartas,COL,2552,M,1975
+Alder,Escobar Forero,COL,2551,M,1977
+Mustafa,Yilmaz,TUR,2550,M,1992
+Vahap,Sanal,TUR,2549,M,1998
+Emre,Can,TUR,2548,M,1990
+Dragan,Solak,TUR,2547,M,1980
+Alexander,Ipatov,TUR,2546,M,1993
+Evgeny,Tomashevsky,RUS,2545,M,1987
+Aleksandra,Goryachkina,FID,2545,F,1998
+Nikita,Petrov,MNE,2544,M,1996
+Denis,Kadric,MNE,2543,M,1995
+Ante,Brkic,CRO,2542,M,1988
+Marin,Bosiocic,CRO,2541,M,1988
+Zdenko,Kozul,CRO,2540,M,1966
+Zhongyi,Tan,CHN,2540,F,1991
+Mladen,Palac,CRO,2539,M,1971
+Velimir,Ivic,SRB,2538,M,2002
+Aleksandar,Indjic,SRB,2537,M,1995
+Robert,Markus,SRB,2536,M,1983
+Ivan,Ivanisevic,SRB,2535,M,1977
+Milos,Perunovic,SRB,2534,M,1984
+Luka,Budisavljevic,SRB,2533,M,2004
+Kiril,Georgiev,BUL,2532,M,1965
+Momchil,Nikolov,BUL,2531,M,1985
+Martin,Petrov,BUL,2530,M,2000
+Hristos,Banikas,GRE,2529,M,1978
+Ioannis,Papaioannou,GRE,2528,M,1976
+Dimitrios,Mastrovasilis,GRE,2527,M,1983
+Stamatis,Kourkoulos-Arditis,GRE,2526,M,1998
+Evgeny,Postny,ISR,2525,M,1981
+Bibisara,Assaubayeva,KAZ,2525,F,2004
+Maxim,Rodshtein,ISR,2524,M,1989
+Tamir,Nabaty,ISR,2523,M,1991
+Ilia,Smirin,ISR,2522,M,1968
+Emil,Sutovsky,ISR,2521,M,1977
+Avital,Boruchovsky,ISR,2520,M,1997
+Ori,Kobo,ISR,2519,M,1997
+Anna,Muzychuk,UKR,2518,F,1990
+Ahmed,Adly,EGY,2518,M,1987
+Bassem,Amin,EGY,2517,M,1988
+Adham,Fawzy,EGY,2516,M,2000
+Bilel,Bellahcene,ALG,2515,M,1998
+Kenny,Solomon,RSA,2514,M,1979
+Daniel,Cawdery,RSA,2513,M,1982
+Andrew,Woodward,USA,2512,M,2010
+Christopher,Yoo,USA,2511,M,2006
+Brandon,Jacobson,USA,2510,M,2003
+Mariya,Muzychuk,UKR,2510,F,1992
+Kirk,Ghazarian,USA,2509,M,2006
+Brewington,Hardaway,USA,2508,M,2009
+Koneru,Humpy,IND,2508,F,1987
+Arthur,Guo,USA,2507,M,2006
+Eric,Hansen,CAN,2506,M,1992
+Aman,Hambleton,CAN,2505,M,1992
+Kateryna,Lagno,RUS,2505,F,1989
+Razvan,Preotu,CAN,2504,M,1999
+Shawn,Rodrigue-Lemieux,CAN,2503,M,2004
+Evgeny,Bareev,CAN,2502,M,1966
+Nikolay,Noritsyn,CAN,2501,M,1991
+Anton,Kovalyov,CAN,2500,M,1992
+Gawain,Jones,ENG,2499,M,1987
+Luke,McShane,ENG,2498,M,1984
+Nana,Dzagnidze,GEO,2498,F,1987
+Matthew,Sadler,ENG,2497,M,1974
+Nigel,Short,ENG,2496,M,1965
+Ravi,Haria,ENG,2495,M,1999
+Daniel,Fernandez,ENG,2494,M,1995
+Ameet,Ghasi,ENG,2493,M,1987
+Shreyas,Royal,ENG,2492,M,2009
+Vaishali,Rameshbabu,IND,2492,F,2001
+Lorin,D'Costa,ENG,2491,M,1984
+Keith,Arkell,ENG,2490,M,1961
+Mark,Hebden,ENG,2489,M,1958
+Divya,Deshmukh,IND,2488,F,2005
+Harika,Dronavalli,IND,2482,F,1991
+Polina,Shuvalova,FID,2475,F,2001
+Carissa,Yip,USA,2469,F,2003
+Sarasadat,Khademalsharieh,ESP,2465,F,1997
+Nino,Batsiashvili,GEO,2461,F,1987
+Elisabeth,Paehtz,GER,2458,F,1985
+Alina,Kashlinskaya,POL,2456,F,1993
+Alice,Lee,USA,2454,F,2009
+Gunay,Mammadzada,AZE,2448,F,2000
+Zhansaya,Abdumalik,KAZ,2445,F,2000
+Alexandra,Kosteniuk,SUI,2440,F,1984
+Irina,Krush,USA,2393,F,1983
