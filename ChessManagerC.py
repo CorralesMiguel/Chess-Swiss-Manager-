@@ -1,24 +1,57 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
+import ordenar_lista as ol
 
 #FUNCIONES
+
+def leer_rondas(ultima_ronda):
+    jugadores = {}
+
+    for numero in range(1, ultima_ronda + 1):
+        ronda = pd.read_csv(f"output/ronda_{numero}_resultados.csv")
+
+        for indice, fila in ronda.iterrows():
+            blancas = int(fila["No. B"])
+            if blancas not in jugadores:
+                jugadores[blancas] = {"puntos": 0, "colores": "", "rivales": [], "bye": False}
+
+            if pd.isna(fila["No. N"]):
+                jugadores[blancas]["bye"] = True
+                jugadores[blancas]["puntos"] += 1
+                continue
+
+            jugadores[blancas]["colores"] += "B"
+
+            negras = int(fila["No. N"])
+            if negras not in jugadores:
+                jugadores[negras] = {"puntos": 0, "colores": "", "rivales": [], "bye": False}
+            jugadores[negras]["colores"] += "N"
+
+            jugadores[negras]["rivales"].append(blancas)
+            jugadores[blancas]["rivales"].append(negras)
+
+            resultado = fila["Resultado"]
+
+            if resultado == "1-0":
+                jugadores[blancas]["puntos"] += 1
+            elif resultado == "0-1":
+                jugadores[negras]["puntos"] += 1
+            elif resultado == "0.5-0.5":
+                jugadores[blancas]["puntos"] += 0.5
+                jugadores[negras]["puntos"] += 0.5
+
+    return jugadores
 
 
 
 
 #Ordenar lista inicial de jugadores por rating
 
-Lista_inicial = pd.read_csv("input/Lista_de_jugadores.csv")
-
-ordenado = Lista_inicial.sort_values("elo", ascending=False).reset_index(drop=True)  #Se ordena la lista de jugadores por elo de mayor a menor y se reinicia el índice
-ordenado.to_csv("output/Lista_de_jugadores_ordenado.csv", index=False)
-
-
+Lista_ordenada = ol.ordenar_jugadores()
 
 #Designar primera ronda
 
-Lista_ordenada = pd.read_csv('output/Lista_de_jugadores_ordenado.csv')
 Cantidad_jugadores = len(Lista_ordenada)
 
 
