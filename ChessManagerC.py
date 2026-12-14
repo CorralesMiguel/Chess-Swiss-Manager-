@@ -2,6 +2,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
 import ordenar_lista as ol
+import random
+import os 
 
 #FUNCIONES
 
@@ -43,8 +45,89 @@ def leer_rondas(ultima_ronda):
 
     return jugadores
 
+def emparejar(jugadores):
+    orden = sorted(jugadores, key=lambda n: (-jugadores[n]["puntos"], n))
 
+    libre = None
+    if len(orden) % 2 != 0:
+        for n in reversed(orden):
+            if jugadores[n]["bye"] == False:
+                libre = n
+                orden.remove(n)
+                break
 
+    parejas = []
+    while len(orden) > 0:
+        primero = orden.pop(0)
+
+        segundo = None
+        for n in orden:
+            if n not in jugadores[primero]["rivales"]:
+                segundo = n
+                break
+
+        if segundo is None:
+            segundo = orden[0]
+
+        orden.remove(segundo)
+        parejas.append((primero, segundo))
+
+    return parejas, libre
+
+def asignar_colores(jugadores, a, b):
+    color_a = jugadores[a]["colores"][-1:]
+    color_b = jugadores[b]["colores"][-1:]
+
+    if color_a == "N" and color_b != "N":
+        return a, b
+    elif color_a == "B" and color_b != "B":
+        return b, a
+    else:
+        return random.choice([(a, b), (b, a)])
+
+def generar_ronda(ultima_ronda):
+    jugadores = leer_rondas(ultima_ronda)
+    parejas, libre = emparejar(jugadores)
+
+    lista = pd.read_csv("output/Lista_de_jugadores_ordenado.csv")
+    filas = []
+
+    for mesa, (a, b) in enumerate(parejas, start=1):
+        blancas, negras = asignar_colores(jugadores, a, b)
+        jugador_b = lista.iloc[blancas - 1]
+        jugador_n = lista.iloc[negras - 1]
+
+        filas.append({
+            "Mesa": mesa,
+            "No. B": blancas,
+            "Jugador (Blancas)": jugador_b["apellidos"] + ", " + jugador_b["nombres"],
+            "ELO B": jugador_b["elo"],
+            "Pts. B": jugadores[blancas]["puntos"],
+            "Resultado": "",
+            "Pts. N": jugadores[negras]["puntos"],
+            "Jugador (Negras)": jugador_n["apellidos"] + ", " + jugador_n["nombres"],
+            "ELO N": jugador_n["elo"],
+            "No. N": negras
+        })
+
+    if libre is not None:
+        jugador = lista.iloc[libre - 1]
+
+        filas.append({
+            "Mesa": len(parejas) + 1,
+            "No. B": libre,
+            "Jugador (Blancas)": jugador["apellidos"] + ", " + jugador["nombres"],
+            "ELO B": jugador["elo"],
+            "Pts. B": jugadores[libre]["puntos"],
+            "Resultado": "",
+            "Pts. N": "",
+            "Jugador (Negras)": "",
+            "ELO N": "",
+            "No. N": ""
+        })
+
+    nueva = pd.DataFrame(filas)
+    nueva.to_csv(f"output/ronda_{ultima_ronda + 1}_resultados.csv", index=False)
 
 #Ordenar lista inicial de jugadores por rating
 
@@ -121,4 +204,22 @@ for Numero_mesa, ((pos1, jugador1), (pos2, jugador2)) in enumerate(zip(grupo1.it
 
 
 Ronda_1 = pd.DataFrame(parejas, columns=["Mesa", "No. B", "Jugador (Blancas)", "ELO B", "Pts. B", "Resultado", "Pts. N", "Jugador (Negras)", "ELO N", "No. N"])
-Ronda_1.to_csv("output/Ronda_1_ejemplo.csv", index=False)
+if not os.path.exists("output/ronda_1_resultados.csv"):
+    Ronda_1.to_csv("output/ronda_1_resultados.csv", index=False)
+
+for ronda in range(1, 11):
+    siguiente = f"output/ronda_{ronda + 1}_resultados.csv"
+    if os.path.exists(siguiente):
+        continue
+
+    while True:
+        input(f"Llena los resultados de la ronda {ronda}, guarda y presiona Enter...")
+        tabla = pd.read_csv(f"output/ronda_{ronda}_resultados.csv")
+        partidas = tabla[tabla["No. N"].notna()]
+
+        if partidas["Resultado"].isin(["1-0", "0-1", "0.5-0.5"]).all():
+            break
+        print("Hay resultados vacíos o mal escritos.")
+
+    generar_ronda(ronda)
+    print(f"Ronda {ronda + 1} creada.")
