@@ -1,33 +1,33 @@
 ranking_inicial,nombres,apellidos,federacion,elo,sexo,anio_nacimiento,puntos,ronda_1,ronda_2,ronda_3,desempate_buchholz,desempate_buchholz_cortado,victorias_negras
-16,Quang Liem,Le,VIE,2732,M,1991,3,1b32,1w3,1b18,4,3,2
-26,Dommaraju,Gukesh,IND,2710,M,2006,3,1w10,1b14,1w12,4,3,1
-21,Yagiz Kaan,Erdogmus,TUR,2719,M,2011,3,1b5,1w11,1b22,2,2,2
-7,Rameshbabu,Praggnanandhaa,IND,2763,M,2005,2.5,1w23,0.5b4,1w2,5.5,4,0
-6,Wesley,So,USA,2771,M,1993,2.5,0.5b22,1w5,1b24,2.5,2.5,1
-4,Javokhir,Sindarov,UZB,2782,M,2005,2,1b20,0.5w7,0.5b9,6.5,4.5,1
-9,Yi,Wei,CHN,2761,M,1999,2,0.5w25,1b17,0.5w4,6,4,1
-20,Levon,Aronian,USA,2719,M,1982,2,0w4,1b27,1w19,5,3.5,1
-12,Arjun,Erigaisi,IND,2746,M,2003,2,1b28,1w24,0b26,4.5,4,1
-25,Dmitry,Andreikin,FID,2714,M,1990,2,0.5b9,0.5w15,1b11,4,3.5,1
-23,Richard,Rapport,HUN,2718,M,1996,2,0b7,1w32,1b5,3.5,3.5,1
-17,Liren,Ding,CHN,2723,M,1992,2,1b1,0w9,1b28,2.5,2.5,2
-22,Ian,Nepomniachtchi,RUS,2719,M,1990,1.5,0.5w6,1b31,0w21,7,5.5,1
-18,Sarin,Nihal,IND,2720,M,2004,1.5,0.5w2,1b29,0w16,5.5,4.5,1
-3,Fabiano,Caruana,USA,2783,M,1992,1.5,0.5w19,0b16,1w14,5.5,4.5,0
-15,Leinier,Dominguez Perez,USA,2732,M,1983,1.5,0w31,0.5b25,1w29,4.5,3.5,0
-31,Nodirbek,Yakubboev,UZB,2701,M,2002,1.5,1b15,0w22,0.5b30,4.5,3,1
-2,Hikaru,Nakamura,USA,2792,M,1987,1.5,0.5b18,1w1,0b7,4,4,0
-19,M. Amin,Tabatabaei,IRI,2720,M,2001,1.5,0.5b3,1w13,0b20,3.5,3.5,0
-30,Yangyi,Yu,CHN,2705,M,1994,1.5,0w14,1b10,0.5w31,3.5,2.5,1
-27,Shakhriyar,Mamedyarov,AZE,2709,M,1985,1.5,0.5b11,0w20,1b1,2.5,2.5,1
-14,Viswanathan,Anand,IND,2739,M,1969,1,1b30,0w26,0b3,6,4.5,1
-32,Hans Moke,Niemann,USA,2697,M,2003,1,0w16,0b23,1w8,5.5,5,0
-24,Jorden,Van Foreest,NED,2715,M,1999,1,1w8,0b12,0w6,5,4.5,0
-10,Alireza,Firouzja,FRA,2757,M,2003,1,0b26,0w30,1b13,4.5,4.5,1
-29,Parham,Maghsoodloo,IRI,2705,M,2000,1,1b13,0w18,0b15,3,3,1
-11,Anish,Giri,NED,2747,M,1994,0.5,0.5w27,0b21,0w25,6.5,5,0
-28,Maxime,Vachier-Lagrave,FRA,2707,M,1990,0.5,0w12,0.5b8,0w17,4.5,4,0
-8,Vincent,Keymer,GER,2761,M,2004,0.5,0b24,0.5w28,0b32,2.5,2,0
-5,Nodirbek,Abdusattorov,UZB,2772,M,2004,0,0w21,0b6,0w23,7.5,5.5,0
-1,Magnus,Carlsen,NOR,2823,M,1990,0,0w17,0b2,0w27,5,3.5,0
-13,Jan-Krzysztof,Duda,POL,2741,M,1998,0,0w29,0b19,0w10,3.5,2.5,0
+3,Fabiano,Caruana,USA,2783,M,1992,2.5,1b19,0.5w6,1b12,6,4,2
+14,Viswanathan,Anand,IND,2739,M,1969,2.5,1w30,0.5b7,1w15,5.5,4,0
+7,Rameshbabu,Praggnanandhaa,IND,2763,M,2005,2.5,1b23,0.5w14,1b17,4,4,2
+25,Dmitry,Andreikin,FID,2714,M,1990,2.5,1w9,1b11,0.5w1,4,3,1
+31,Nodirbek,Yakubboev,UZB,2701,M,2002,2.5,0.5w15,1b13,1w5,4,3,1
+8,Vincent,Keymer,GER,2761,M,2004,2.5,0.5w24,1b18,1w11,3.5,2.5,1
+1,Magnus,Carlsen,NOR,2823,M,1990,2,0.5b17,1w29,0.5b25,5.5,4,0
+12,Arjun,Erigaisi,IND,2746,M,2003,2,1w28,1b5,0w3,5,4,1
+6,Wesley,So,USA,2771,M,1993,2,1w22,0.5b3,0.5w20,5,4,0
+19,M. Amin,Tabatabaei,IRI,2720,M,2001,2,0w3,1b9,1w32,4.5,3.5,1
+10,Alireza,Firouzja,FRA,2757,M,2003,2,0.5w26,1b20,0.5w28,4,3,1
+17,Liren,Ding,CHN,2723,M,1992,1.5,0.5w1,1b32,0w7,5.5,4.5,1
+20,Levon,Aronian,USA,2719,M,1982,1.5,1b4,0w10,0.5b6,5.5,4,1
+24,Jorden,Van Foreest,NED,2715,M,1999,1.5,0.5b8,0.5w4,0.5b21,5.5,4,0
+15,Leinier,Dominguez Perez,USA,2732,M,1983,1.5,0.5b31,1w2,0b14,5,5,0
+29,Parham,Maghsoodloo,IRI,2705,M,2000,1.5,0.5w13,0b1,1w26,4.5,3.5,0
+13,Jan-Krzysztof,Duda,POL,2741,M,1998,1.5,0.5b29,0w31,1b2,4,4,1
+28,Maxime,Vachier-Lagrave,FRA,2707,M,1990,1.5,0b12,1w23,0.5b10,4,4,0
+4,Javokhir,Sindarov,UZB,2782,M,2005,1.5,0w20,0.5b24,1w18,4,3,0
+30,Yangyi,Yu,CHN,2705,M,1994,1.5,0b14,1w27,0.5b16,3.5,3.5,0
+21,Yagiz Kaan,Erdogmus,TUR,2719,M,2011,1.5,0w5,1b22,0.5w24,3.5,2.5,1
+5,Nodirbek,Abdusattorov,UZB,2772,M,2004,1,1b21,0w12,0b31,6,4.5,1
+11,Anish,Giri,NED,2747,M,1994,1,1b27,0w25,0b8,5,5,1
+9,Yi,Wei,CHN,2761,M,1999,1,0b25,0w19,1b23,4.5,4.5,1
+32,Hans Moke,Niemann,USA,2697,M,2003,1,1b16,0w17,0b19,4.5,3.5,1
+26,Dommaraju,Gukesh,IND,2710,M,2006,1,0.5b10,0.5w16,0b29,4.5,3.5,0
+18,Sarin,Nihal,IND,2720,M,2004,1,1b2,0w8,0b4,4,4,1
+22,Ian,Nepomniachtchi,RUS,2719,M,1990,1,0b6,0w21,1b27,3.5,3.5,1
+16,Quang Liem,Le,VIE,2732,M,1991,1,0w32,0.5b26,0.5w30,3.5,2.5,0
+23,Richard,Rapport,HUN,2718,M,1996,0,0w7,0b28,0w9,5,4,0
+2,Hikaru,Nakamura,USA,2792,M,1987,0,0w18,0b15,0w13,4,3,0
+27,Shakhriyar,Mamedyarov,AZE,2709,M,1985,0,0w11,0b30,0w22,3.5,2.5,0

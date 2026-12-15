@@ -231,7 +231,7 @@ def blancas_para_j1(j1, j2):  # Decide si j1 lleva blancas usando preferencias d
     return (d1 < d2) if d1 != d2 else (j1.ranking_inicial % 2 != 0)
 
 
-def buscar_parejas(lista, estricto=True, permitir_repetidos=False):  #Empareja priorizando misma puntuación / menor diferencia de puntos y respetando colores
+def buscar_parejas(lista, estricto=True, permitir_repetidos=False):  # Empareja priorizando igualdad de puntos y respetando colores
     if not lista:
         return []
 
@@ -264,7 +264,26 @@ def buscar_parejas(lista, estricto=True, permitir_repetidos=False):  #Empareja p
     return None
 
 
-def emparejar(jugadores, ronda):  #Ordena jugadores, asigna BYE si hay número impar y genera las mesas priorizando igualdad de puntaje y colores
+def emparejar_voraz_por_puntos(activos):  # Respaldo que empareja minimizando diferencia de puntos y evitando rivales repetidos si es posible
+    disponibles = list(activos)
+    parejas = []
+    while len(disponibles) >= 2:
+        j1 = disponibles.pop(0)
+        candidatos = sorted(
+            disponibles,
+            key=lambda r: (
+                1 if r.ranking_inicial in j1.rivales() else 0,
+                abs(j1.puntos - r.puntos),
+                clave(r),
+            ),
+        )
+        j2 = candidatos[0]
+        disponibles.remove(j2)
+        parejas.append((j1, j2))
+    return parejas
+
+
+def emparejar(jugadores, ronda):  # Ordena jugadores, asigna BYE si hay número impar y genera las mesas priorizando igualdad de puntaje y colores
     activos = sorted(jugadores, key=clave)
     bye = None
     if len(activos) % 2:
@@ -283,10 +302,10 @@ def emparejar(jugadores, ronda):  #Ordena jugadores, asigna BYE si hay número i
 
     parejas = buscar_parejas(activos, estricto=True, permitir_repetidos=False)
     if parejas is None:
-        print("Aviso: no se pueden evitar todas las repeticiones; se minimizan repeticiones y diferencia de puntos.")
-        parejas = buscar_parejas(activos, estricto=False, permitir_repetidos=True) or list(
-            zip(activos[::2], activos[1::2])
-        )
+        parejas = buscar_parejas(activos, estricto=False, permitir_repetidos=True)
+    if parejas is None:
+        print("Aviso: no se pueden evitar todas las repeticiones; se empareja por menor diferencia de puntos.")
+        parejas = emparejar_voraz_por_puntos(activos)
 
     mesas = [(a, b) if blancas_para_j1(a, b) else (b, a) for a, b in parejas]
     mesas.sort(key=lambda m: (-max(m[0].puntos, m[1].puntos), -(m[0].puntos + m[1].puntos)))
