@@ -1,0 +1,5 @@
+Chess Swiss Manager es un software para facilitar la realizacion de torneos de ajedrez bajo el formato suizo. El formato suizo tiene como principales caracteristicas:
+- Ningun jugador puede repetir un mismo rival.
+- Cada jugador se enfrenta a un rival que tenga el mismo puntaje o similar, hasta la ronda actual.
+- Cada jugador puede disputar el total de rondas, sin importa que pierda todas y cada una, no hay fase de eliminacion.
+- En Ajedrez al existir dos bandos con significativas diferencias, se prevalece que cada jugador alterne de color de piezas ha medida que avanzan las rondas. 
