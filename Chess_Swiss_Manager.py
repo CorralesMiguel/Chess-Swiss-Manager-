@@ -231,47 +231,66 @@ def blancas_para_j1(j1, j2):  # Decide si j1 lleva blancas usando preferencias d
     return (d1 < d2) if d1 != d2 else (j1.ranking_inicial % 2 != 0)
 
 
-def buscar_parejas(lista, estricto=True): #Con ayuda de las anteriores 3 subfunciones, busca el rival mas adeacuado para mantener la alternancia de colores
+def buscar_parejas(lista, estricto=True, permitir_repetidos=False):  #Empareja priorizando misma puntuación / menor diferencia de puntos y respetando colores
     if not lista:
         return []
 
     j1, resto = lista[0], lista[1:]
+    candidatos = sorted(
+        resto,
+        key=lambda r: (abs(j1.puntos - r.puntos), clave(r)),
+    )
 
-    for j2 in resto:
-        if j2.ranking_inicial in j1.rivales():
+    for j2 in candidatos:
+        if not permitir_repetidos and j2.ranking_inicial in j1.rivales():
             continue
         if estricto and not colores_compatibles(j1, j2):
             continue
 
-        sub = buscar_parejas([x for x in resto if x is not j2], estricto=estricto)
+        sub = buscar_parejas(
+            [x for x in resto if x is not j2],
+            estricto=estricto,
+            permitir_repetidos=permitir_repetidos,
+        )
         if sub is not None:
             return [(j1, j2)] + sub
 
-    # Si en modo estricto no hubo combinación válida, reintenta relajando colores
     if estricto:
-        return buscar_parejas(lista, estricto=False)
+        return buscar_parejas(lista, estricto=False, permitir_repetidos=permitir_repetidos)
+
+    if not permitir_repetidos:
+        return buscar_parejas(lista, estricto=True, permitir_repetidos=True)
 
     return None
 
 
-def emparejar(jugadores, ronda): #Ordena jugadores, asigna BYE si hay número impar y genera las mesas de la ronda (mitad vs mitad en ronda 1 o suizo con colores en siguientes)
+def emparejar(jugadores, ronda):  #Ordena jugadores, asigna BYE si hay número impar y genera las mesas priorizando igualdad de puntaje y colores
     activos = sorted(jugadores, key=clave)
     bye = None
     if len(activos) % 2:
         bye = next((j for j in reversed(activos) if "BYE" not in j.historial), activos[-1])
         activos = [j for j in activos if j is not bye]
+
     if ronda == 1:
         mitad = len(activos) // 2
         arriba_b = random.random() < 0.5
-        mesas = [(activos[i], activos[i + mitad]) if (i % 2 == 0) == arriba_b
-                 else (activos[i + mitad], activos[i]) for i in range(mitad)]
+        mesas = [
+            (activos[i], activos[i + mitad]) if (i % 2 == 0) == arriba_b
+            else (activos[i + mitad], activos[i])
+            for i in range(mitad)
+        ]
         return mesas, bye
-    parejas = buscar_parejas(activos)
-    if parejas is None:
-        print("Aviso: no se pueden evitar todas las repeticiones; algunas parejas repiten rival.")
-        parejas = list(zip(activos[::2], activos[1::2]))
-    return [(a, b) if blancas_para_j1(a, b) else (b, a) for a, b in parejas], bye
 
+    parejas = buscar_parejas(activos, estricto=True, permitir_repetidos=False)
+    if parejas is None:
+        print("Aviso: no se pueden evitar todas las repeticiones; se minimizan repeticiones y diferencia de puntos.")
+        parejas = buscar_parejas(activos, estricto=False, permitir_repetidos=True) or list(
+            zip(activos[::2], activos[1::2])
+        )
+
+    mesas = [(a, b) if blancas_para_j1(a, b) else (b, a) for a, b in parejas]
+    mesas.sort(key=lambda m: (-max(m[0].puntos, m[1].puntos), -(m[0].puntos + m[1].puntos)))
+    return mesas, bye
 
 def encabezado(titulo): #Imprime la lineas horizontale de los titulos
     print("\n" + "=" * ANCHO + "\n" + titulo.center(ANCHO) + "\n" + "=" * ANCHO)

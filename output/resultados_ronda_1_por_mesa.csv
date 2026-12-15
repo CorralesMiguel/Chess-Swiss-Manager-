@@ -1,17 +1,17 @@
 Mesa,No. B,Jugador (Blancas),ELO B,Pts. B,Resultado,Pts. N,Jugador (Negras),ELO N,No. N
-1,1,"Carlsen, Magnus",2823,0,0.5-0.5,0,"Ding, Liren",2723,17
-2,18,"Nihal, Sarin",2720,0,0-1,0,"Nakamura, Hikaru",2792,2
-3,3,"Caruana, Fabiano",2783,0,0-1,0,"Tabatabaei, M. Amin",2720,19
-4,20,"Aronian, Levon",2719,0,1-0,0,"Sindarov, Javokhir",2782,4
-5,5,"Abdusattorov, Nodirbek",2772,0,0.5-0.5,0,"Erdogmus, Yagiz Kaan",2719,21
-6,22,"Nepomniachtchi, Ian",2719,0,1-0,0,"So, Wesley",2771,6
-7,7,"Praggnanandhaa, Rameshbabu",2763,0,0-1,0,"Rapport, Richard",2718,23
-8,24,"Van Foreest, Jorden",2715,0,0.5-0.5,0,"Keymer, Vincent",2761,8
-9,9,"Wei, Yi",2761,0,0-1,0,"Andreikin, Dmitry",2714,25
+1,1,"Carlsen, Magnus",2823,0,0-1,0,"Ding, Liren",2723,17
+2,18,"Nihal, Sarin",2720,0,0.5-0.5,0,"Nakamura, Hikaru",2792,2
+3,3,"Caruana, Fabiano",2783,0,0.5-0.5,0,"Tabatabaei, M. Amin",2720,19
+4,20,"Aronian, Levon",2719,0,0-1,0,"Sindarov, Javokhir",2782,4
+5,5,"Abdusattorov, Nodirbek",2772,0,0-1,0,"Erdogmus, Yagiz Kaan",2719,21
+6,22,"Nepomniachtchi, Ian",2719,0,0.5-0.5,0,"So, Wesley",2771,6
+7,7,"Praggnanandhaa, Rameshbabu",2763,0,1-0,0,"Rapport, Richard",2718,23
+8,24,"Van Foreest, Jorden",2715,0,1-0,0,"Keymer, Vincent",2761,8
+9,9,"Wei, Yi",2761,0,0.5-0.5,0,"Andreikin, Dmitry",2714,25
 10,26,"Gukesh, Dommaraju",2710,0,1-0,0,"Firouzja, Alireza",2757,10
 11,11,"Giri, Anish",2747,0,0.5-0.5,0,"Mamedyarov, Shakhriyar",2709,27
-12,28,"Vachier-Lagrave, Maxime",2707,0,0.5-0.5,0,"Erigaisi, Arjun",2746,12
-13,13,"Duda, Jan-Krzysztof",2741,0,1-0,0,"Maghsoodloo, Parham",2705,29
-14,30,"Yu, Yangyi",2705,0,0.5-0.5,0,"Anand, Viswanathan",2739,14
-15,15,"Dominguez Perez, Leinier",2732,0,0.5-0.5,0,"Yakubboev, Nodirbek",2701,31
-16,32,"Niemann, Hans Moke",2697,0,0.5-0.5,0,"Le, Quang Liem",2732,16
+12,28,"Vachier-Lagrave, Maxime",2707,0,0-1,0,"Erigaisi, Arjun",2746,12
+13,13,"Duda, Jan-Krzysztof",2741,0,0-1,0,"Maghsoodloo, Parham",2705,29
+14,30,"Yu, Yangyi",2705,0,0-1,0,"Anand, Viswanathan",2739,14
+15,15,"Dominguez Perez, Leinier",2732,0,0-1,0,"Yakubboev, Nodirbek",2701,31
+16,32,"Niemann, Hans Moke",2697,0,0-1,0,"Le, Quang Liem",2732,16

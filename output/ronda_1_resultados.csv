@@ -1,33 +1,33 @@
 ranking_inicial,nombres,apellidos,federacion,elo,sexo,anio_nacimiento,puntos,ronda_1,desempate_buchholz,desempate_buchholz_cortado,victorias_negras
-2,Hikaru,Nakamura,USA,2792,M,1987,1,1b18,0,0,1
-19,M. Amin,Tabatabaei,IRI,2720,M,2001,1,1b3,0,0,1
-23,Richard,Rapport,HUN,2718,M,1996,1,1b7,0,0,1
-25,Dmitry,Andreikin,FID,2714,M,1990,1,1b9,0,0,1
-13,Jan-Krzysztof,Duda,POL,2741,M,1998,1,1w29,0,0,0
-20,Levon,Aronian,USA,2719,M,1982,1,1w4,0,0,0
-22,Ian,Nepomniachtchi,RUS,2719,M,1990,1,1w6,0,0,0
+4,Javokhir,Sindarov,UZB,2782,M,2005,1,1b20,0,0,1
+12,Arjun,Erigaisi,IND,2746,M,2003,1,1b28,0,0,1
+14,Viswanathan,Anand,IND,2739,M,1969,1,1b30,0,0,1
+16,Quang Liem,Le,VIE,2732,M,1991,1,1b32,0,0,1
+17,Liren,Ding,CHN,2723,M,1992,1,1b1,0,0,1
+21,Yagiz Kaan,Erdogmus,TUR,2719,M,2011,1,1b5,0,0,1
+29,Parham,Maghsoodloo,IRI,2705,M,2000,1,1b13,0,0,1
+31,Nodirbek,Yakubboev,UZB,2701,M,2002,1,1b15,0,0,1
+7,Rameshbabu,Praggnanandhaa,IND,2763,M,2005,1,1w23,0,0,0
+24,Jorden,Van Foreest,NED,2715,M,1999,1,1w8,0,0,0
 26,Dommaraju,Gukesh,IND,2710,M,2006,1,1w10,0,0,0
-1,Magnus,Carlsen,NOR,2823,M,1990,0.5,0.5w17,0.5,0.5,0
-5,Nodirbek,Abdusattorov,UZB,2772,M,2004,0.5,0.5w21,0.5,0.5,0
-8,Vincent,Keymer,GER,2761,M,2004,0.5,0.5b24,0.5,0.5,0
+2,Hikaru,Nakamura,USA,2792,M,1987,0.5,0.5b18,0.5,0.5,0
+3,Fabiano,Caruana,USA,2783,M,1992,0.5,0.5w19,0.5,0.5,0
+6,Wesley,So,USA,2771,M,1993,0.5,0.5b22,0.5,0.5,0
+9,Yi,Wei,CHN,2761,M,1999,0.5,0.5w25,0.5,0.5,0
 11,Anish,Giri,NED,2747,M,1994,0.5,0.5w27,0.5,0.5,0
-12,Arjun,Erigaisi,IND,2746,M,2003,0.5,0.5b28,0.5,0.5,0
-14,Viswanathan,Anand,IND,2739,M,1969,0.5,0.5b30,0.5,0.5,0
-15,Leinier,Dominguez Perez,USA,2732,M,1983,0.5,0.5w31,0.5,0.5,0
-16,Quang Liem,Le,VIE,2732,M,1991,0.5,0.5b32,0.5,0.5,0
-17,Liren,Ding,CHN,2723,M,1992,0.5,0.5b1,0.5,0.5,0
-21,Yagiz Kaan,Erdogmus,TUR,2719,M,2011,0.5,0.5b5,0.5,0.5,0
-24,Jorden,Van Foreest,NED,2715,M,1999,0.5,0.5w8,0.5,0.5,0
+18,Sarin,Nihal,IND,2720,M,2004,0.5,0.5w2,0.5,0.5,0
+19,M. Amin,Tabatabaei,IRI,2720,M,2001,0.5,0.5b3,0.5,0.5,0
+22,Ian,Nepomniachtchi,RUS,2719,M,1990,0.5,0.5w6,0.5,0.5,0
+25,Dmitry,Andreikin,FID,2714,M,1990,0.5,0.5b9,0.5,0.5,0
 27,Shakhriyar,Mamedyarov,AZE,2709,M,1985,0.5,0.5b11,0.5,0.5,0
-28,Maxime,Vachier-Lagrave,FRA,2707,M,1990,0.5,0.5w12,0.5,0.5,0
-30,Yangyi,Yu,CHN,2705,M,1994,0.5,0.5w14,0.5,0.5,0
-31,Nodirbek,Yakubboev,UZB,2701,M,2002,0.5,0.5b15,0.5,0.5,0
-32,Hans Moke,Niemann,USA,2697,M,2003,0.5,0.5w16,0.5,0.5,0
-3,Fabiano,Caruana,USA,2783,M,1992,0,0w19,1,1,0
-4,Javokhir,Sindarov,UZB,2782,M,2005,0,0b20,1,1,0
-6,Wesley,So,USA,2771,M,1993,0,0b22,1,1,0
-7,Rameshbabu,Praggnanandhaa,IND,2763,M,2005,0,0w23,1,1,0
-9,Yi,Wei,CHN,2761,M,1999,0,0w25,1,1,0
+1,Magnus,Carlsen,NOR,2823,M,1990,0,0w17,1,1,0
+5,Nodirbek,Abdusattorov,UZB,2772,M,2004,0,0w21,1,1,0
+8,Vincent,Keymer,GER,2761,M,2004,0,0b24,1,1,0
 10,Alireza,Firouzja,FRA,2757,M,2003,0,0b26,1,1,0
-18,Sarin,Nihal,IND,2720,M,2004,0,0w2,1,1,0
-29,Parham,Maghsoodloo,IRI,2705,M,2000,0,0b13,1,1,0
+13,Jan-Krzysztof,Duda,POL,2741,M,1998,0,0w29,1,1,0
+15,Leinier,Dominguez Perez,USA,2732,M,1983,0,0w31,1,1,0
+20,Levon,Aronian,USA,2719,M,1982,0,0w4,1,1,0
+23,Richard,Rapport,HUN,2718,M,1996,0,0b7,1,1,0
+28,Maxime,Vachier-Lagrave,FRA,2707,M,1990,0,0w12,1,1,0
+30,Yangyi,Yu,CHN,2705,M,1994,0,0w14,1,1,0
+32,Hans Moke,Niemann,USA,2697,M,2003,0,0w16,1,1,0

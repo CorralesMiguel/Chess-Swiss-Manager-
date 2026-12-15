@@ -1,17 +1,17 @@
 Mesa,No. B,Jugador (Blancas),ELO B,Pts. B,Resultado,Pts. N,Jugador (Negras),ELO N,No. N
-1,23,"Rapport, Richard",2718,1.5,0-1,2.5,"Aronian, Levon",2719,20
-2,19,"Tabatabaei, M. Amin",2720,2.5,0-1,2.5,"Gukesh, Dommaraju",2710,26
-3,2,"Nakamura, Hikaru",2792,2,0.5-0.5,2.5,"Nepomniachtchi, Ian",2719,22
-4,12,"Erigaisi, Arjun",2746,1.5,0-1,2,"Duda, Jan-Krzysztof",2741,13
-5,14,"Anand, Viswanathan",2739,1.5,0.5-0.5,2,"Vachier-Lagrave, Maxime",2707,28
-6,25,"Andreikin, Dmitry",2714,1.5,1-0,2,"Dominguez Perez, Leinier",2732,15
-7,8,"Keymer, Vincent",2761,1.5,0-1,2,"Niemann, Hans Moke",2697,32
-8,31,"Yakubboev, Nodirbek",2701,1.5,0-1,2,"Praggnanandhaa, Rameshbabu",2763,7
-9,17,"Ding, Liren",2723,1.5,0.5-0.5,1.5,"Yu, Yangyi",2705,30
-10,21,"Erdogmus, Yagiz Kaan",2719,1.5,0-1,1.5,"Van Foreest, Jorden",2715,24
-11,10,"Firouzja, Alireza",2757,1.5,0.5-0.5,1.5,"Abdusattorov, Nodirbek",2772,5
-12,16,"Le, Quang Liem",2732,1,1-0,1,"Nihal, Sarin",2720,18
-13,6,"So, Wesley",2771,1,0-1,1,"Carlsen, Magnus",2823,1
-14,4,"Sindarov, Javokhir",2782,1,1-0,1,"Giri, Anish",2747,11
-15,29,"Maghsoodloo, Parham",2705,1,1-0,0,"Wei, Yi",2761,9
-16,27,"Mamedyarov, Shakhriyar",2709,0.5,0.5-0.5,0.5,"Caruana, Fabiano",2783,3
+1,16,"Le, Quang Liem",2732,3,0.5-0.5,3,"Gukesh, Dommaraju",2710,26
+2,21,"Erdogmus, Yagiz Kaan",2719,3,0.5-0.5,2.5,"Praggnanandhaa, Rameshbabu",2763,7
+3,6,"So, Wesley",2771,2.5,0.5-0.5,2,"Wei, Yi",2761,9
+4,12,"Erigaisi, Arjun",2746,2,1-0,2,"Aronian, Levon",2719,20
+5,4,"Sindarov, Javokhir",2782,2,0-1,1.5,"Nepomniachtchi, Ian",2719,22
+6,25,"Andreikin, Dmitry",2714,2,0.5-0.5,1.5,"Nihal, Sarin",2720,18
+7,23,"Rapport, Richard",2718,2,0-1,1.5,"Caruana, Fabiano",2783,3
+8,17,"Ding, Liren",2723,2,0.5-0.5,1.5,"Dominguez Perez, Leinier",2732,15
+9,2,"Nakamura, Hikaru",2792,1.5,1-0,1.5,"Yu, Yangyi",2705,30
+10,31,"Yakubboev, Nodirbek",2701,1.5,1-0,1,"Niemann, Hans Moke",2697,32
+11,19,"Tabatabaei, M. Amin",2720,1.5,1-0,1,"Van Foreest, Jorden",2715,24
+12,27,"Mamedyarov, Shakhriyar",2709,1.5,0.5-0.5,0.5,"Vachier-Lagrave, Maxime",2707,28
+13,14,"Anand, Viswanathan",2739,1,0.5-0.5,0.5,"Giri, Anish",2747,11
+14,10,"Firouzja, Alireza",2757,1,0.5-0.5,0,"Abdusattorov, Nodirbek",2772,5
+15,29,"Maghsoodloo, Parham",2705,1,0-1,0,"Carlsen, Magnus",2823,1
+16,8,"Keymer, Vincent",2761,0.5,0-1,0,"Duda, Jan-Krzysztof",2741,13

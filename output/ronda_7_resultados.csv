@@ -1,33 +1,33 @@
 ranking_inicial,nombres,apellidos,federacion,elo,sexo,anio_nacimiento,puntos,ronda_1,ronda_2,ronda_3,ronda_4,ronda_5,ronda_6,ronda_7,desempate_buchholz,desempate_buchholz_cortado,victorias_negras
-13,Jan-Krzysztof,Duda,POL,2741,M,1998,6,1w29,0b2,1w25,1b12,1w19,1b17,1w14,23.5,21,2
-26,Dommaraju,Gukesh,IND,2710,M,2006,5,1w10,0.5b25,1w23,1b19,0.5w2,0b4,1w11,23.5,21.5,1
-30,Yangyi,Yu,CHN,2705,M,1994,5,0.5w14,1b27,0w19,0.5b17,1w29,1b31,1w12,21.5,19,2
-25,Dmitry,Andreikin,FID,2714,M,1990,4.5,1b9,0.5w26,0b13,1w15,0.5b20,0.5w22,1b28,29,28,2
-4,Javokhir,Sindarov,UZB,2782,M,2005,4.5,0b20,1w3,0b24,1w11,1b7,1w26,0.5b32,28.5,25.5,1
-32,Hans Moke,Niemann,USA,2697,M,2003,4.5,0.5w16,0.5b31,1w17,1b8,0w14,1b2,0.5w4,26,23,2
-20,Levon,Aronian,USA,2719,M,1982,4.5,1w4,0.5b19,1w2,1b23,0.5w25,0b14,0.5w8,25,23,1
-24,Jorden,Van Foreest,NED,2715,M,1999,4.5,0.5w8,0b17,1w4,1b21,0.5w16,1b19,0.5w2,24,21.5,2
-22,Ian,Nepomniachtchi,RUS,2719,M,1990,4.5,1w6,0.5b23,1w14,0.5b2,0.5w17,0.5b25,0.5w10,23,21,0
-14,Viswanathan,Anand,IND,2739,M,1969,4,0.5b30,1w11,0b22,0.5w28,1b32,1w20,0b13,31.5,28.5,1
-8,Vincent,Keymer,GER,2761,M,2004,4,0.5b24,1w1,0b28,0w32,1b5,1w15,0.5b20,28,25,1
-28,Maxime,Vachier-Lagrave,FRA,2707,M,1990,4,0.5w12,0.5b21,1w8,0.5b14,0.5w10,1b16,0w25,24.5,22,1
-15,Leinier,Dominguez Perez,USA,2732,M,1983,4,0.5w31,0.5b16,1w12,0b25,1w23,0b8,1w19,22,20,0
-17,Liren,Ding,CHN,2723,M,1992,3.5,0.5b1,1w24,0b32,0.5w30,0.5b22,0w13,1b7,31.5,28,1
-2,Hikaru,Nakamura,USA,2792,M,1987,3.5,1b18,1w13,0b20,0.5w22,0.5b26,0w32,0.5b24,30,29,1
-31,Nodirbek,Yakubboev,UZB,2701,M,2002,3.5,0.5b15,0.5w32,0.5b1,0w7,1b18,0w30,1b5,24.5,23.5,2
-10,Alireza,Firouzja,FRA,2757,M,2003,3.5,0b26,1w9,0.5b18,0.5w5,0.5b28,0.5w7,0.5b22,22,21,0
-7,Rameshbabu,Praggnanandhaa,IND,2763,M,2005,3.5,0w23,1b6,1w16,1b31,0w4,0.5b10,0w17,22,20,2
-1,Magnus,Carlsen,NOR,2823,M,1990,3.5,0.5w17,0b8,0.5w31,1b6,0.5w12,0.5b29,0.5w16,21.5,19.5,1
-3,Fabiano,Caruana,USA,2783,M,1992,3.5,0w19,0b4,0.5w29,0.5b27,1w21,0.5b12,1w9,19,18,0
-16,Quang Liem,Le,VIE,2732,M,1991,3,0.5b32,0.5w15,0b7,1w18,0.5b24,0w28,0.5b1,25,24,0
-11,Anish,Giri,NED,2747,M,1994,3,0.5w27,0b14,0.5w21,0b4,1w6,1w18,0b26,22,21,0
-29,Parham,Maghsoodloo,IRI,2705,M,2000,3,0b13,0.5w18,0.5b3,1w9,0b30,0.5w1,0.5w23,22,21,0
-21,Yagiz Kaan,Erdogmus,TUR,2719,M,2011,3,0.5b5,0.5w28,0.5b11,0w24,0b3,1w9,0.5b6,21,20,0
-5,Nodirbek,Abdusattorov,UZB,2772,M,2004,3,0.5w21,0b12,1w27,0.5b10,0w8,1b23,0w31,21,19,1
-19,M. Amin,Tabatabaei,IRI,2720,M,2001,2.5,1b3,0.5w20,1b30,0w26,0b13,0w24,0b15,32.5,29,2
-12,Arjun,Erigaisi,IND,2746,M,2003,2.5,0.5b28,1w5,0b15,0w13,0.5b1,0.5w3,0b30,29,26,0
-27,Shakhriyar,Mamedyarov,AZE,2709,M,1985,2.5,0.5b11,0w30,0b5,0.5w3,0b9,0.5w6,1b18,18.5,17.5,1
-23,Richard,Rapport,HUN,2718,M,1996,2,1b7,0.5w22,0b26,0w20,0b15,0w5,0.5b29,27.5,24.5,1
-6,Wesley,So,USA,2771,M,1993,2,0b22,0w7,1b9,0w1,0b11,0.5b27,0.5w21,21,20,1
-9,Yi,Wei,CHN,2761,M,1999,1,0w25,0b10,0w6,0b29,1w27,0b21,0b3,22,20,0
-18,Sarin,Nihal,IND,2720,M,2004,1,0w2,0.5b29,0.5w10,0b16,0w31,0b11,0w27,22,19.5,0
+16,Quang Liem,Le,VIE,2732,M,1991,6,1b32,1w3,1b18,0.5w26,0.5b7,1w22,1b9,26.5,24,3
+21,Yagiz Kaan,Erdogmus,TUR,2719,M,2011,6,1b5,1w11,1b22,0.5w7,1b26,0.5w9,1b20,23,22.5,4
+26,Dommaraju,Gukesh,IND,2710,M,2006,5.5,1w10,1b14,1w12,0.5b16,0w21,1b6,1w19,32,29.5,2
+17,Liren,Ding,CHN,2723,M,1992,5.5,1b1,0w9,1b28,0.5w15,1b30,1w20,1b22,20.5,18,4
+6,Wesley,So,USA,2771,M,1993,5,0.5b22,1w5,1b24,0.5w9,1b3,0w26,1b15,23,22.5,3
+7,Rameshbabu,Praggnanandhaa,IND,2763,M,2005,4.5,1w23,0.5b4,1w2,0.5b21,0.5w16,0b19,1w12,31,28,0
+19,M. Amin,Tabatabaei,IRI,2720,M,2001,4.5,0.5b3,1w13,0b20,1w24,1b15,1w7,0b26,25.5,23,1
+9,Yi,Wei,CHN,2761,M,1999,4,0.5w25,1b17,0.5w4,0.5b6,1w2,0.5b21,0w16,34,30.5,1
+12,Arjun,Erigaisi,IND,2746,M,2003,4,1b28,1w24,0b26,1w20,0b22,1w3,0b7,26,23.5,1
+24,Jorden,Van Foreest,NED,2715,M,1999,4,1w8,0b12,0w6,0b19,1w23,1b31,1w4,25.5,23.5,1
+2,Hikaru,Nakamura,USA,2792,M,1987,4,0.5b18,1w1,0b7,1w30,0b9,0.5w15,1b28,22,19.5,1
+25,Dmitry,Andreikin,FID,2714,M,1990,4,0.5b9,0.5w15,1b11,0.5w18,0b20,0.5w30,1b32,20,18,2
+10,Alireza,Firouzja,FRA,2757,M,2003,4,0b26,0w30,1b13,0.5w5,1b1,1w11,0.5b3,19,18.5,2
+22,Ian,Nepomniachtchi,RUS,2719,M,1990,3.5,0.5w6,1b31,0w21,1b4,1w12,0b16,0w17,33.5,30,2
+18,Sarin,Nihal,IND,2720,M,2004,3.5,0.5w2,1b29,0w16,0.5b25,0.5w31,0b4,1w27,26.5,24,1
+4,Javokhir,Sindarov,UZB,2782,M,2005,3.5,1b20,0.5w7,0.5b9,0w22,0.5b11,1w18,0b24,24.5,22.5,1
+31,Nodirbek,Yakubboev,UZB,2701,M,2002,3.5,1b15,0w22,0.5b30,1w32,0.5b18,0w24,0.5b13,21.5,19,1
+20,Levon,Aronian,USA,2719,M,1982,3,0w4,1b27,1w19,0b12,1w25,0b17,0w21,30,27.5,1
+3,Fabiano,Caruana,USA,2783,M,1992,3,0.5w19,0b16,1w14,1b23,0w6,0b12,0.5w10,29,26.5,1
+13,Jan-Krzysztof,Duda,POL,2741,M,1998,3,0w29,0b19,0w10,1b8,0.5w8,1b27,0.5w31,21.5,19.5,2
+23,Richard,Rapport,HUN,2718,M,1996,3,0b7,1w32,1b5,0w3,0b24,0w28,1b5,17.5,17,2
+29,Parham,Maghsoodloo,IRI,2705,M,2000,3,1b13,0w18,0b15,0w1,1b5,0.5w8,0.5b30,16.5,16,2
+15,Leinier,Dominguez Perez,USA,2732,M,1983,2.5,0w31,0.5b25,1w29,0.5b17,0w19,0.5b2,0w6,29.5,26.5,0
+30,Yangyi,Yu,CHN,2705,M,1994,2.5,0w14,1b10,0.5w31,0b2,0w17,0.5b25,0.5w29,26.5,24,1
+28,Maxime,Vachier-Lagrave,FRA,2707,M,1990,2.5,0w12,0.5b8,0w17,0.5b27,0.5w14,1b23,0w2,23.5,21.5,1
+32,Hans Moke,Niemann,USA,2697,M,2003,2.5,0w16,0b23,1w8,0b31,0.5w27,1b14,0w25,23.5,21.5,1
+1,Magnus,Carlsen,NOR,2823,M,1990,2.5,0w17,0b2,0w27,1b29,0w10,1w5,0.5b11,21.5,21,1
+14,Viswanathan,Anand,IND,2739,M,1969,2.5,1b30,0w26,0b3,0.5w11,0.5b28,0w32,0.5b8,20,18,1
+27,Shakhriyar,Mamedyarov,AZE,2709,M,1985,2.5,0.5b11,0w20,1b1,0.5w28,0.5b32,0w13,0b18,19,17,1
+11,Anish,Giri,NED,2747,M,1994,2,0.5w27,0b21,0w25,0.5b14,0.5w4,0b10,0.5w1,25,22.5,0
+8,Vincent,Keymer,GER,2761,M,2004,2,0b24,0.5w28,0b32,0w13,0.5b13,0.5b29,0.5w14,20.5,18,0
+5,Nodirbek,Abdusattorov,UZB,2772,M,2004,0.5,0w21,0b6,0w23,0.5b10,0w29,0b1,0w23,26.5,24,0

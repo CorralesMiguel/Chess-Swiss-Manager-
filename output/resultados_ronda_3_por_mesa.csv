@@ -1,17 +1,17 @@
 Mesa,No. B,Jugador (Blancas),ELO B,Pts. B,Resultado,Pts. N,Jugador (Negras),ELO N,No. N
-1,20,"Aronian, Levon",2719,1.5,1-0,2,"Nakamura, Hikaru",2792,2
-2,26,"Gukesh, Dommaraju",2710,1.5,1-0,1.5,"Rapport, Richard",2718,23
-3,30,"Yu, Yangyi",2705,1.5,0-1,1.5,"Tabatabaei, M. Amin",2720,19
-4,22,"Nepomniachtchi, Ian",2719,1.5,1-0,1.5,"Anand, Viswanathan",2739,14
-5,13,"Duda, Jan-Krzysztof",2741,1,1-0,1.5,"Andreikin, Dmitry",2714,25
-6,15,"Dominguez Perez, Leinier",2732,1,1-0,1.5,"Erigaisi, Arjun",2746,12
-7,28,"Vachier-Lagrave, Maxime",2707,1,1-0,1.5,"Keymer, Vincent",2761,8
-8,32,"Niemann, Hans Moke",2697,1,1-0,1.5,"Ding, Liren",2723,17
-9,7,"Praggnanandhaa, Rameshbabu",2763,1,1-0,1,"Le, Quang Liem",2732,16
-10,1,"Carlsen, Magnus",2823,0.5,0.5-0.5,1,"Yakubboev, Nodirbek",2701,31
-11,24,"Van Foreest, Jorden",2715,0.5,1-0,1,"Sindarov, Javokhir",2782,4
-12,18,"Nihal, Sarin",2720,0.5,0.5-0.5,1,"Firouzja, Alireza",2757,10
-13,11,"Giri, Anish",2747,0.5,0.5-0.5,1,"Erdogmus, Yagiz Kaan",2719,21
-14,5,"Abdusattorov, Nodirbek",2772,0.5,1-0,0.5,"Mamedyarov, Shakhriyar",2709,27
-15,3,"Caruana, Fabiano",2783,0,0.5-0.5,0.5,"Maghsoodloo, Parham",2705,29
-16,9,"Wei, Yi",2761,0,0-1,0,"So, Wesley",2771,6
+1,26,"Gukesh, Dommaraju",2710,2,1-0,2,"Erigaisi, Arjun",2746,12
+2,18,"Nihal, Sarin",2720,1.5,0-1,2,"Le, Quang Liem",2732,16
+3,22,"Nepomniachtchi, Ian",2719,1.5,0-1,2,"Erdogmus, Yagiz Kaan",2719,21
+4,9,"Wei, Yi",2761,1.5,0.5-0.5,1.5,"Sindarov, Javokhir",2782,4
+5,7,"Praggnanandhaa, Rameshbabu",2763,1.5,1-0,1.5,"Nakamura, Hikaru",2792,2
+6,24,"Van Foreest, Jorden",2715,1,0-1,1.5,"So, Wesley",2771,6
+7,20,"Aronian, Levon",2719,1,1-0,1.5,"Tabatabaei, M. Amin",2720,19
+8,30,"Yu, Yangyi",2705,1,0.5-0.5,1,"Yakubboev, Nodirbek",2701,31
+9,3,"Caruana, Fabiano",2783,0.5,1-0,1,"Anand, Viswanathan",2739,14
+10,11,"Giri, Anish",2747,0.5,0-1,1,"Andreikin, Dmitry",2714,25
+11,28,"Vachier-Lagrave, Maxime",2707,0.5,0-1,1,"Ding, Liren",2723,17
+12,15,"Dominguez Perez, Leinier",2732,0.5,1-0,1,"Maghsoodloo, Parham",2705,29
+13,5,"Abdusattorov, Nodirbek",2772,0,0-1,1,"Rapport, Richard",2718,23
+14,32,"Niemann, Hans Moke",2697,0,1-0,0.5,"Keymer, Vincent",2761,8
+15,1,"Carlsen, Magnus",2823,0,0-1,0.5,"Mamedyarov, Shakhriyar",2709,27
+16,13,"Duda, Jan-Krzysztof",2741,0,0-1,0,"Firouzja, Alireza",2757,10

@@ -1,17 +1,17 @@
 Mesa,No. B,Jugador (Blancas),ELO B,Pts. B,Resultado,Pts. N,Jugador (Negras),ELO N,No. N
-1,2,"Nakamura, Hikaru",2792,1,1-0,1,"Duda, Jan-Krzysztof",2741,13
-2,19,"Tabatabaei, M. Amin",2720,1,0.5-0.5,1,"Aronian, Levon",2719,20
-3,23,"Rapport, Richard",2718,1,0.5-0.5,1,"Nepomniachtchi, Ian",2719,22
-4,25,"Andreikin, Dmitry",2714,1,0.5-0.5,1,"Gukesh, Dommaraju",2710,26
-5,8,"Keymer, Vincent",2761,0.5,1-0,0.5,"Carlsen, Magnus",2823,1
-6,12,"Erigaisi, Arjun",2746,0.5,1-0,0.5,"Abdusattorov, Nodirbek",2772,5
-7,14,"Anand, Viswanathan",2739,0.5,1-0,0.5,"Giri, Anish",2747,11
-8,16,"Le, Quang Liem",2732,0.5,0.5-0.5,0.5,"Dominguez Perez, Leinier",2732,15
-9,17,"Ding, Liren",2723,0.5,1-0,0.5,"Van Foreest, Jorden",2715,24
-10,21,"Erdogmus, Yagiz Kaan",2719,0.5,0.5-0.5,0.5,"Vachier-Lagrave, Maxime",2707,28
-11,27,"Mamedyarov, Shakhriyar",2709,0.5,0-1,0.5,"Yu, Yangyi",2705,30
-12,31,"Yakubboev, Nodirbek",2701,0.5,0.5-0.5,0.5,"Niemann, Hans Moke",2697,32
-13,4,"Sindarov, Javokhir",2782,0,1-0,0,"Caruana, Fabiano",2783,3
-14,6,"So, Wesley",2771,0,0-1,0,"Praggnanandhaa, Rameshbabu",2763,7
-15,10,"Firouzja, Alireza",2757,0,1-0,0,"Wei, Yi",2761,9
-16,29,"Maghsoodloo, Parham",2705,0,0.5-0.5,0,"Nihal, Sarin",2720,18
+1,4,"Sindarov, Javokhir",2782,1,0.5-0.5,1,"Praggnanandhaa, Rameshbabu",2763,7
+2,12,"Erigaisi, Arjun",2746,1,1-0,1,"Van Foreest, Jorden",2715,24
+3,14,"Anand, Viswanathan",2739,1,0-1,1,"Gukesh, Dommaraju",2710,26
+4,16,"Le, Quang Liem",2732,1,1-0,0.5,"Caruana, Fabiano",2783,3
+5,17,"Ding, Liren",2723,1,0-1,0.5,"Wei, Yi",2761,9
+6,21,"Erdogmus, Yagiz Kaan",2719,1,1-0,0.5,"Giri, Anish",2747,11
+7,29,"Maghsoodloo, Parham",2705,1,0-1,0.5,"Nihal, Sarin",2720,18
+8,31,"Yakubboev, Nodirbek",2701,1,0-1,0.5,"Nepomniachtchi, Ian",2719,22
+9,2,"Nakamura, Hikaru",2792,0.5,1-0,0,"Carlsen, Magnus",2823,1
+10,6,"So, Wesley",2771,0.5,1-0,0,"Abdusattorov, Nodirbek",2772,5
+11,19,"Tabatabaei, M. Amin",2720,0.5,1-0,0,"Duda, Jan-Krzysztof",2741,13
+12,25,"Andreikin, Dmitry",2714,0.5,0.5-0.5,0,"Dominguez Perez, Leinier",2732,15
+13,27,"Mamedyarov, Shakhriyar",2709,0.5,0-1,0,"Aronian, Levon",2719,20
+14,8,"Keymer, Vincent",2761,0,0.5-0.5,0,"Vachier-Lagrave, Maxime",2707,28
+15,10,"Firouzja, Alireza",2757,0,0-1,0,"Yu, Yangyi",2705,30
+16,23,"Rapport, Richard",2718,0,1-0,0,"Niemann, Hans Moke",2697,32

@@ -1,17 +1,17 @@
 Mesa,No. B,Jugador (Blancas),ELO B,Pts. B,Resultado,Pts. N,Jugador (Negras),ELO N,No. N
-1,13,"Duda, Jan-Krzysztof",2741,5,1-0,4,"Anand, Viswanathan",2739,14
-2,32,"Niemann, Hans Moke",2697,4,0.5-0.5,4,"Sindarov, Javokhir",2782,4
-3,20,"Aronian, Levon",2719,4,0.5-0.5,3.5,"Keymer, Vincent",2761,8
-4,28,"Vachier-Lagrave, Maxime",2707,4,0-1,3.5,"Andreikin, Dmitry",2714,25
-5,26,"Gukesh, Dommaraju",2710,4,1-0,3,"Giri, Anish",2747,11
-6,24,"Van Foreest, Jorden",2715,4,0.5-0.5,3,"Nakamura, Hikaru",2792,2
-7,22,"Nepomniachtchi, Ian",2719,4,0.5-0.5,3,"Firouzja, Alireza",2757,10
-8,30,"Yu, Yangyi",2705,4,1-0,2.5,"Erigaisi, Arjun",2746,12
-9,7,"Praggnanandhaa, Rameshbabu",2763,3.5,0-1,2.5,"Ding, Liren",2723,17
-10,15,"Dominguez Perez, Leinier",2732,3,1-0,2.5,"Tabatabaei, M. Amin",2720,19
-11,1,"Carlsen, Magnus",2823,3,0.5-0.5,2.5,"Le, Quang Liem",2732,16
-12,5,"Abdusattorov, Nodirbek",2772,3,0-1,2.5,"Yakubboev, Nodirbek",2701,31
-13,6,"So, Wesley",2771,1.5,0.5-0.5,2.5,"Erdogmus, Yagiz Kaan",2719,21
-14,29,"Maghsoodloo, Parham",2705,2.5,0.5-0.5,1.5,"Rapport, Richard",2718,23
-15,3,"Caruana, Fabiano",2783,2.5,1-0,1,"Wei, Yi",2761,9
-16,18,"Nihal, Sarin",2720,1,0-1,1.5,"Mamedyarov, Shakhriyar",2709,27
+1,9,"Wei, Yi",2761,4,0-1,5,"Le, Quang Liem",2732,16
+2,20,"Aronian, Levon",2719,3,0-1,5,"Erdogmus, Yagiz Kaan",2719,21
+3,26,"Gukesh, Dommaraju",2710,4.5,1-0,4.5,"Tabatabaei, M. Amin",2720,19
+4,22,"Nepomniachtchi, Ian",2719,3.5,0-1,4.5,"Ding, Liren",2723,17
+5,7,"Praggnanandhaa, Rameshbabu",2763,3.5,1-0,4,"Erigaisi, Arjun",2746,12
+6,15,"Dominguez Perez, Leinier",2732,2.5,0-1,4,"So, Wesley",2771,6
+7,24,"Van Foreest, Jorden",2715,3,1-0,3.5,"Sindarov, Javokhir",2782,4
+8,3,"Caruana, Fabiano",2783,2.5,0.5-0.5,3.5,"Firouzja, Alireza",2757,10
+9,28,"Vachier-Lagrave, Maxime",2707,2.5,0-1,3,"Nakamura, Hikaru",2792,2
+10,13,"Duda, Jan-Krzysztof",2741,2.5,0.5-0.5,3,"Yakubboev, Nodirbek",2701,31
+11,32,"Niemann, Hans Moke",2697,2.5,0-1,3,"Andreikin, Dmitry",2714,25
+12,18,"Nihal, Sarin",2720,2.5,1-0,2.5,"Mamedyarov, Shakhriyar",2709,27
+13,30,"Yu, Yangyi",2705,2,0.5-0.5,2.5,"Maghsoodloo, Parham",2705,29
+14,11,"Giri, Anish",2747,1.5,0.5-0.5,2,"Carlsen, Magnus",2823,1
+15,8,"Keymer, Vincent",2761,1.5,0.5-0.5,2,"Anand, Viswanathan",2739,14
+16,5,"Abdusattorov, Nodirbek",2772,0.5,0-1,2,"Rapport, Richard",2718,23
