@@ -156,41 +156,32 @@ def guardar_mesa(n, registros, bye_info=None): #Guarda en CSV los emparejamiento
             w.writerow([len(registros) + 1, jb.ranking_inicial, f"{jb.apellidos}, {jb.nombres}",
                         jb.elo, f"{pts_b:g}", "BYE", "", "", "", ""])
 
+
 def solicitar_total_rondas(ultima, jugadores):  #Valida el rango de rondas según jugadores (máx. 13), sugiere impar y devuelve el total
     n_jugadores = len(jugadores)
     max_posibles = min(13, n_jugadores - 1)
     min_rondas = ultima + 1
-
     if max_posibles < min_rondas:
-        print(
-            f"No es posible disputar más rondas con {n_jugadores} jugadores "
-            f"(máximo permitido {max_posibles}, siguiente ronda necesaria {min_rondas})."
-        )
+        print(f"No es posible disputar más rondas con {n_jugadores} jugadores (máximo permitido {max_posibles}, siguiente ronda necesaria {min_rondas}).")
         return None
-
     while True:
-        total = pedir_entero(
-            f"Cantidad total de rondas ({min_rondas} a {max_posibles}, con {n_jugadores} jugadores): ",
-            min_rondas,
-        )
+        total = pedir_entero(f"Cantidad total de rondas ({min_rondas} a {max_posibles}, con {n_jugadores} jugadores): ", min_rondas)
         if total > max_posibles:
             print(f"Con {n_jugadores} jugadores y límite de 13 rondas, el máximo permitido es {max_posibles}.")
             continue
-
         if total % 2 == 0:
             sugerida = total + 1 if total + 1 <= max_posibles else (total - 1 if total - 1 >= min_rondas else None)
-            if sugerida is not None:
-                if preguntar_sn(f"Se prefiere un número impar de rondas. ¿Usar {sugerida} en lugar de {total}?"):
-                    total = sugerida
-            else:
+            if sugerida is not None and preguntar_sn(f"Se prefiere un número impar de rondas. ¿Usar {sugerida} en lugar de {total}?"):
+                total = sugerida
+            elif sugerida is None:
                 print("Aviso: no hay un número impar dentro del rango permitido; se usará el valor ingresado.")
         return total
+
 
 def racha_actual(col):  # Devuelve el último color jugado y su racha consecutiva actual
     if not col:
         return "", 0
-    ultimo = col[-1]
-    cnt = 0
+    ultimo, cnt = col[-1], 0
     for c in reversed(col):
         if c == ultimo:
             cnt += 1
@@ -208,18 +199,12 @@ def color_preferido(j):  # Indica si el jugador prefiere blancas (True), negras 
         return False
     if ultimo == "b" and racha >= 2:
         return True
-    if ultimo == "w":
-        return False
-    if ultimo == "b":
-        return True
-    return None
+    return ultimo == "b"
 
 
 def colores_compatibles(j1, j2):  # Comprueba si dos jugadores tienen preferencias de color complementarias o neutrales
     p1, p2 = color_preferido(j1), color_preferido(j2)
-    if p1 is None or p2 is None:
-        return True
-    return p1 != p2
+    return True if p1 is None or p2 is None else p1 != p2
 
 
 def blancas_para_j1(j1, j2):  # Decide si j1 lleva blancas usando preferencias de color y balance histórico
@@ -231,85 +216,53 @@ def blancas_para_j1(j1, j2):  # Decide si j1 lleva blancas usando preferencias d
     return (d1 < d2) if d1 != d2 else (j1.ranking_inicial % 2 != 0)
 
 
-def buscar_parejas(lista, estricto=True, permitir_repetidos=False):  # Empareja priorizando igualdad de puntos y respetando colores
+def buscar_parejas(lista, estricto=True, permitir_repetidos=False): #Con ayuda de las anteriores 3 subfunciones, busca el rival mas adeacuado para mantener la alternancia de colores
     if not lista:
         return []
-
     j1, resto = lista[0], lista[1:]
-    candidatos = sorted(
-        resto,
-        key=lambda r: (abs(j1.puntos - r.puntos), clave(r)),
-    )
-
+    candidatos = sorted(resto, key=lambda r: (abs(j1.puntos - r.puntos), clave(r)))
     for j2 in candidatos:
         if not permitir_repetidos and j2.ranking_inicial in j1.rivales():
             continue
         if estricto and not colores_compatibles(j1, j2):
             continue
-
-        sub = buscar_parejas(
-            [x for x in resto if x is not j2],
-            estricto=estricto,
-            permitir_repetidos=permitir_repetidos,
-        )
+        sub = buscar_parejas([x for x in resto if x is not j2], estricto=estricto, permitir_repetidos=permitir_repetidos)
         if sub is not None:
             return [(j1, j2)] + sub
-
     if estricto:
         return buscar_parejas(lista, estricto=False, permitir_repetidos=permitir_repetidos)
-
     if not permitir_repetidos:
         return buscar_parejas(lista, estricto=True, permitir_repetidos=True)
-
     return None
 
 
-def emparejar_voraz_por_puntos(activos):  # Respaldo que empareja minimizando diferencia de puntos y evitando rivales repetidos si es posible
-    disponibles = list(activos)
-    parejas = []
-    while len(disponibles) >= 2:
-        j1 = disponibles.pop(0)
-        candidatos = sorted(
-            disponibles,
-            key=lambda r: (
-                1 if r.ranking_inicial in j1.rivales() else 0,
-                abs(j1.puntos - r.puntos),
-                clave(r),
-            ),
-        )
-        j2 = candidatos[0]
-        disponibles.remove(j2)
-        parejas.append((j1, j2))
-    return parejas
-
-
-def emparejar(jugadores, ronda):  # Ordena jugadores, asigna BYE si hay número impar y genera las mesas priorizando igualdad de puntaje y colores
+def emparejar(jugadores, ronda): #Ordena jugadores, asigna BYE si hay número impar y genera las mesas (mitad vs mitad en ronda 1 o suizo con colores en siguientes)
     activos = sorted(jugadores, key=clave)
     bye = None
     if len(activos) % 2:
         bye = next((j for j in reversed(activos) if "BYE" not in j.historial), activos[-1])
         activos = [j for j in activos if j is not bye]
-
     if ronda == 1:
         mitad = len(activos) // 2
         arriba_b = random.random() < 0.5
-        mesas = [
-            (activos[i], activos[i + mitad]) if (i % 2 == 0) == arriba_b
-            else (activos[i + mitad], activos[i])
-            for i in range(mitad)
-        ]
+        mesas = [(activos[i], activos[i + mitad]) if (i % 2 == 0) == arriba_b
+                 else (activos[i + mitad], activos[i]) for i in range(mitad)]
         return mesas, bye
-
     parejas = buscar_parejas(activos, estricto=True, permitir_repetidos=False)
     if parejas is None:
         parejas = buscar_parejas(activos, estricto=False, permitir_repetidos=True)
     if parejas is None:
-        print("Aviso: no se pueden evitar todas las repeticiones; se empareja por menor diferencia de puntos.")
-        parejas = emparejar_voraz_por_puntos(activos)
-
+        print("Aviso: no se pueden evitar todas las repeticiones; algunas parejas repiten rival.")
+        disp, parejas = list(activos), []
+        while len(disp) >= 2:
+            a = disp.pop(0)
+            b = min(disp, key=lambda r: (r.ranking_inicial in a.rivales(), abs(a.puntos - r.puntos), clave(r)))
+            disp.remove(b)
+            parejas.append((a, b))
     mesas = [(a, b) if blancas_para_j1(a, b) else (b, a) for a, b in parejas]
     mesas.sort(key=lambda m: (-max(m[0].puntos, m[1].puntos), -(m[0].puntos + m[1].puntos)))
     return mesas, bye
+
 
 def encabezado(titulo): #Imprime la lineas horizontale de los titulos
     print("\n" + "=" * ANCHO + "\n" + titulo.center(ANCHO) + "\n" + "=" * ANCHO)
