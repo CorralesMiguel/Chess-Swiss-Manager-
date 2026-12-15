@@ -1,129 +1,257 @@
-Mesa,No. B,Jugador (Blancas),ELO B,Pts. B,Resultado,Pts. N,Jugador (Negras),ELO N,No. N
-1,70,"Robson, Ray",2649,4.0,1-0,4.0,"Shankland, Samuel",2646,73
-2,223,"Hansen, Eric",2506,4.0,1-0,4.0,"Ghasi, Ameet",2493,238
-3,16,"Le, Quang Liem",2732,3.5,1-0,3.5,"Bluebaum, Matthias",2671,46
-4,93,"Moussard, Jules",2626,3.5,0.5-0.5,3.5,"Saric, Ivan",2644,75
-5,114,"Parligras, Mircea-Emilian",2605,3.5,0.5-0.5,3.5,"Fier, Alexandr",2586,134
-6,137,"Henriquez Villagra, Cristobal",2583,3.5,1-0,3.5,"Supi, Luis Paulo",2585,135
-7,154,"Almeida Quintana, Omar",2566,3.5,0.5-0.5,3.5,"Boruchovsky, Avital",2520,206
-8,229,"Noritsyn, Nikolay",2501,3.5,0-1,3.5,"Garcia Pantoja, Roberto",2554,167
-9,23,"Rapport, Richard",2718,3.0,1-0,3.0,"Duda, Jan-Krzysztof",2741,13
-10,24,"Van Foreest, Jorden",2715,3.0,0-1,3.0,"Andreikin, Dmitry",2714,25
-11,40,"Sevian, Samuel",2684,3.0,0-1,3.0,"Yu, Yangyi",2705,30
-12,53,"Vitiugov, Nikita",2663,3.0,0-1,3.0,"Martirosyan, Haik M.",2669,48
-13,66,"Artemiev, Vladislav",2653,3.0,0-1,3.0,"Martinez Alcantara, Jose Eduardo",2654,62
-14,84,"Warmerdam, Max",2635,3.0,0.5-0.5,3.0,"Gelfand, Boris",2629,90
-15,91,"Shirov, Alexei",2628,3.0,1-0,3.0,"Sadhwani, Raunak",2632,87
-16,109,"Jobava, Baadur",2610,3.0,0.5-0.5,3.0,"Kollars, Dmitrij",2597,122
-17,124,"Huschenbeth, Niclas",2596,3.0,1-0,3.0,"Peralta, Fernando",2589,131
-18,145,"Iturrizaga Bonelli, Eduardo",2575,3.0,0-1,3.0,"Leon Hoyos, Manuel",2572,148
-19,155,"Bruzon Batista, Lazaro",2565,3.0,0-1,3.0,"Cubas, Jose Fernando",2561,159
-20,186,"Palac, Mladen",2539,3.0,0-1,3.0,"Yilmaz, Mustafa",2550,173
-21,190,"Ivanisevic, Ivan",2535,3.0,0-1,3.0,"Markus, Robert",2536,189
-22,193,"Georgiev, Kiril",2532,3.0,1-0,3.0,"Kourkoulos-Arditis, Stamatis",2526,199
-23,209,"Adly, Ahmed",2518,3.0,0.5-0.5,3.0,"Smirin, Ilia",2522,204
-24,239,"Royal, Shreyas",2492,3.0,1-0,3.0,"Kashlinskaya, Alina",2456,251
-25,1,"Carlsen, Magnus",2823,2.5,0.5-0.5,2.5,"Abdusattorov, Nodirbek",2772,5
-26,4,"Sindarov, Javokhir",2782,2.5,0-1,2.5,"So, Wesley",2771,6
-27,7,"Praggnanandhaa, Rameshbabu",2763,2.5,0.5-0.5,2.5,"Giri, Anish",2747,11
-28,27,"Mamedyarov, Shakhriyar",2709,2.5,0.5-0.5,2.5,"Tabatabaei, M. Amin",2720,19
-29,49,"Eljanov, Pavel",2665,2.5,0.5-0.5,2.5,"Xiong, Jeffery",2671,47
-30,54,"Muradli, Mahammad",2662,2.5,0.5-0.5,2.5,"Sargissian, Gabriel",2638,81
-31,94,"Fressinet, Laurent",2625,2.5,0-1,2.5,"Svane, Frederik",2657,59
-32,97,"Tari, Aryan",2622,2.5,1-0,2.5,"L'Ami, Erwin",2624,95
-33,99,"Daneshvar, Bardiya",2620,2.5,0-1,2.5,"Durarbayli, Vasif",2615,104
-34,107,"Vakhidov, Jakhongir",2612,2.5,1-0,2.5,"Safarli, Eltaj",2614,105
-35,117,"Laznicka, Viktor",2602,2.5,0.5-0.5,2.5,"Suyarov, Mukhammadzokhid",2611,108
-36,126,"Fridman, Daniel",2594,2.5,0-1,2.5,"Piorun, Kacper",2601,118
-37,128,"Rodriguez Vila, Andres",2592,2.5,1-0,2.5,"Cori, Jorge",2580,140
-38,142,"Cruz, Cristhian",2578,2.5,1-0,2.5,"Mareco, Sandro",2591,129
-39,157,"Delgado Ramirez, Neuris",2563,2.5,0.5-0.5,2.5,"Barrientos, Sergio",2560,160
-40,163,"Valderrama Quiceno, Esteban",2558,2.5,1-0,2.5,"Ruiz Castillo, Joshua",2557,164
-41,170,"Lei, Tingjie",2552,2.5,0-1,2.5,"Rios, Cristhian Camilo",2556,165
-42,182,"Brkic, Ante",2542,2.5,1-0,2.5,"Kadric, Denis",2543,181
-43,184,"Kozul, Zdenko",2540,2.5,0-1,2.5,"Perunovic, Milos",2534,191
-44,213,"Solomon, Kenny",2514,2.5,1-0,2.5,"Woodward, Andrew",2512,215
-45,221,"Humpy, Koneru",2508,2.5,0.5-0.5,2.5,"Cawdery, Daniel",2513,214
-46,227,"Rodrigue-Lemieux, Shawn",2503,2.5,0-1,2.5,"Preotu, Razvan",2504,226
-47,233,"Dzagnidze, Nana",2498,2.5,1-0,2.5,"Jones, Gawain",2499,231
-48,244,"Deshmukh, Divya",2488,2.5,0.5-0.5,2.5,"Arkell, Keith",2490,242
-49,245,"Dronavalli, Harika",2482,2.5,0.5-0.5,2.5,"Paehtz, Elisabeth",2458,250
-50,12,"Erigaisi, Arjun",2746,2.0,0-1,2.0,"Erdogmus, Yagiz Kaan",2719,20
-51,28,"Vachier-Lagrave, Maxime",2707,2.0,0.5-0.5,2.0,"Dominguez Perez, Leinier",2732,15
-52,31,"Yakubboev, Nodirbek",2701,2.0,0.5-0.5,2.0,"Vidit, Santosh Gujrathi",2693,35
-53,32,"Niemann, Hans Moke",2697,2.0,0-1,2.0,"Wang, Hao",2694,34
-54,37,"Fedoseev, Vladimir",2691,2.0,1-0,2.0,"Esipenko, Andrey",2683,41
-55,43,"Sarana, Alexey",2679,2.0,0.5-0.5,2.0,"Anton Guijarro, David",2661,56
-56,57,"Harikrishna, Pentala",2659,2.0,1-0,2.0,"Karthikeyan, Murali",2658,58
-57,63,"Wojtaszek, Radoslaw",2654,2.0,0-1,2.0,"Morozevich, Alexander",2654,64
-58,67,"Grischuk, Alexander",2652,2.0,0-1,2.0,"Dubov, Daniil",2654,65
-59,68,"Grandelius, Nils",2651,2.0,0-1,2.0,"Svane, Rasmus",2645,74
-60,72,"Matlakov, Maxim",2647,2.0,0.5-0.5,2.0,"Korobov, Anton",2642,77
-61,78,"Bacrot, Etienne",2641,2.0,1-0,2.0,"Donchenko, Alexander",2637,82
-62,92,"Adams, Michael",2627,2.0,1-0,2.0,"Gurel, Ediz",2636,83
-63,110,"Cheparinov, Ivan",2609,2.0,1-0,2.0,"Guseinov, Gadir",2616,103
-64,112,"Shevchenko, Kirill",2607,2.0,0-1,2.0,"Bartel, Mateusz",2600,119
-65,136,"Mekhitarian, Krikor Sevag",2584,2.0,0-1,2.0,"Chigaev, Maksim",2573,147
-66,149,"Hernandez Guerrero, Gilberto",2571,2.0,0-1,2.0,"Bachmann, Axel",2562,158
-67,174,"Sanal, Vahap",2549,2.0,0.5-0.5,2.0,"Avila Pavas, Santiago",2559,162
-68,176,"Solak, Dragan",2547,2.0,0.5-0.5,2.0,"Can, Emre",2548,175
-69,179,"Goryachkina, Aleksandra",2545,2.0,0.5-0.5,2.0,"Ivic, Velimir",2538,187
-70,198,"Mastrovasilis, Dimitrios",2527,2.0,0.5-0.5,2.0,"Papaioannou, Ioannis",2528,197
-71,200,"Postny, Evgeny",2525,2.0,0.5-0.5,2.0,"Kobo, Ori",2519,207
-72,210,"Amin, Bassem",2517,2.0,0.5-0.5,2.0,"Assaubayeva, Bibisara",2525,201
-73,211,"Fawzy, Adham",2516,2.0,1-0,2.0,"Hambleton, Aman",2505,224
-74,228,"Bareev, Evgeny",2502,2.0,0-1,2.0,"Kovalyov, Anton",2500,230
-75,240,"Rameshbabu, Vaishali",2492,2.0,0-1,2.0,"Batsiashvili, Nino",2461,249
-76,252,"Lee, Alice",2454,2.0,1-0,2.0,"Yip, Carissa",2469,247
-77,256,"Krush, Irina",2393,2.0,0.5-0.5,2.0,"Mammadzada, Gunay",2448,253
-78,255,"Kosteniuk, Alexandra",2440,2.0,0-1,1.5,"Nakamura, Hikaru",2792,2
-79,3,"Caruana, Fabiano",2783,1.5,0-1,1.5,"Anand, Viswanathan",2739,14
-80,17,"Ding, Liren",2723,1.5,0-1,1.5,"Aronian, Levon",2719,22
-81,29,"Maghsoodloo, Parham",2705,1.5,0.5-0.5,1.5,"Nihal, Sarin",2720,18
-82,42,"Pranav, Venkatesh",2679,1.5,0.5-0.5,1.5,"Radjabov, Teimour",2689,38
-83,44,"Aravindh, Chithambaram",2673,1.5,0-1,1.5,"Liang, Awonder",2685,39
-84,52,"Leko, Peter",2663,1.5,0.5-0.5,1.5,"Howell, David W L",2665,50
-85,61,"Kasimdzhanov, Rustam",2655,1.5,0-1,1.5,"Deac, Bogdan-Daniel",2661,55
-86,85,"Mishra, Abhimanyu",2634,1.5,0.5-0.5,1.5,"Vallejo Pons, Francisco",2639,80
-87,96,"Gledura, Benjamin",2623,1.5,0.5-0.5,1.5,"Narayanan, S.L.",2633,86
-88,98,"Christiansen, Johan-Sebastian",2621,1.5,1-0,1.5,"Ivanchuk, Vasyl",2631,88
-89,100,"Idani, Pouya",2619,1.5,1-0,1.5,"Mamedov, Rauf",2618,101
-90,102,"Abasov, Nijat",2617,1.5,0.5-0.5,1.5,"Vokhidov, Shamsiddin",2613,106
-91,113,"Lupulescu, Constantin",2606,1.5,0-1,1.5,"Navara, David",2604,115
-92,127,"Meier, Georg",2593,1.5,1-0,1.5,"Gumularz, Szymon",2598,121
-93,132,"Flores, Diego",2588,1.5,0-1,1.5,"Pichot, Alan",2590,130
-94,133,"Oro, Faustino",2587,1.5,0.5-0.5,1.5,"Vasquez Schroeder, Rodrigo",2582,138
-95,143,"Santos Latasa, Jaime",2577,1.5,1-0,1.5,"Cordova, Emilio",2579,141
-96,150,"Gonzalez Zamora, Juan Carlos",2570,1.5,0.5-0.5,1.5,"Illescas Cordoba, Miguel",2576,144
-97,152,"Quesada Perez, Luis Ernesto",2568,1.5,1-0,1.5,"Albornoz Cabrera, Carlos Daniel",2569,151
-98,161,"Zhu, Jiner",2559,1.5,1-0,1.5,"Quesada Perez, Yasser",2567,153
-99,168,"Sanchez, Sebastian Felipe",2553,1.5,0.5-0.5,1.5,"Zapata, Alonso",2555,166
-100,171,"Cuartas, Jaime",2552,1.5,0-1,1.5,"Escobar Forero, Alder",2551,172
-101,178,"Tomashevsky, Evgeny",2545,1.5,0-1,1.5,"Ipatov, Alexander",2546,177
-102,180,"Petrov, Nikita",2544,1.5,1-0,1.5,"Tan, Zhongyi",2540,185
-103,188,"Indjic, Aleksandar",2537,1.5,0.5-0.5,1.5,"Petrov, Martin",2530,195
-104,216,"Yoo, Christopher",2511,1.5,1-0,1.5,"Rodshtein, Maxim",2524,202
-105,203,"Nabaty, Tamir",2523,1.5,0.5-0.5,1.5,"Jacobson, Brandon",2510,217
-106,234,"Sadler, Matthew",2497,1.5,0.5-0.5,1.0,"Wei, Yi",2761,8
-107,33,"Topalov, Veselin",2695,1.0,1-0,1.5,"Haria, Ravi",2495,236
-108,36,"Suleymanli, Aydin",2692,1.0,1-0,1.0,"Pranesh, Munirethinam",2673,45
-109,60,"Oparin, Grigoriy",2656,1.0,0.5-0.5,1.0,"Ponomariov, Ruslan",2643,76
-110,125,"Nisipeanu, Liviu-Dieter",2595,1.0,0-1,1.0,"Hou, Yifan",2596,123
-111,146,"Yuffa, Daniil",2574,1.0,1-0,1.0,"Granda Zuniga, Julio",2581,139
-112,192,"Budisavljevic, Luka",2533,1.0,1-0,1.0,"Bosiocic, Marin",2541,183
-113,194,"Nikolov, Momchil",2531,1.0,1-0,1.0,"Bellahcene, Bilel",2515,212
-114,218,"Muzychuk, Mariya",2510,1.0,0-1,1.0,"Banikas, Hristos",2529,196
-115,225,"Lagno, Kateryna",2505,1.0,0.5-0.5,1.0,"Ghazarian, Kirk",2509,219
-116,220,"Hardaway, Brewington",2508,1.0,1-0,1.0,"Guo, Arthur",2507,222
-117,235,"Short, Nigel",2496,1.0,0-1,1.0,"McShane, Luke",2498,232
-118,237,"Fernandez, Daniel",2494,1.0,1-0,1.0,"D'Costa, Lorin",2491,241
-119,246,"Shuvalova, Polina",2475,1.0,0.5-0.5,1.0,"Hebden, Mark",2489,243
-120,9,"Keymer, Vincent",2761,0.5,0-1,1.0,"Khademalsharieh, Sarasadat",2465,248
-121,21,"Nepomniachtchi, Ian",2719,0.5,0-1,0.5,"Firouzja, Alireza",2757,10
-122,69,"Bu, Xiangzhi",2650,0.5,0.5-0.5,0.5,"Murzin, Volodar",2663,51
-123,89,"Kamsky, Gata",2630,0.5,0.5-0.5,0.5,"Bjerre, Jonas Buhl",2640,79
-124,111,"Naiditsch, Arkadi",2608,0.5,0.5-0.5,0.5,"Teclaf, Pawel",2599,120
-125,169,"Ju, Wenjun",2553,0.5,0-1,0.5,"Quesada Perez, Yuniesky",2564,156
-126,254,"Abdumalik, Zhansaya",2445,0.5,0.5-0.5,0.5,"Muzychuk, Anna",2518,208
-127,71,"Sargsyan, Shant",2648,0.0,0.5-0.5,0.0,"Gukesh, Dommaraju",2710,26
-128,116,"Nguyen, Thai Dai Van",2603,0.0,0-1,0.0,"Sutovsky, Emil",2521,205
+ranking_inicial,nombres,apellidos,federacion,elo,sexo,anio_nacimiento,puntos,ronda_1,ronda_2,ronda_3,ronda_4,ronda_5,desempate_buchholz,desempate_buchholz_cortado,victorias_negras
+230,Anton,Kovalyov,CAN,2500,M,1992,5,1w102,1w222,1b18,1b109,1w234,15,13,2
+187,Velimir,Ivic,SRB,2538,M,2002,5,1b59,1w189,1w190,1b104,1w56,14,12,2
+8,Yi,Wei,CHN,2761,M,1999,5,1b136,1b4,1b128,1w49,1b38,13.5,12.5,4
+252,Alice,Lee,USA,2454,F,2009,4.5,1w124,1b254,0.5w97,1b165,1w158,16.5,14,2
+205,Emil,Sutovsky,ISR,2521,M,1977,4.5,1b77,1w211,0.5b235,1w171,1w65,13.5,12.5,1
+56,David,Anton Guijarro,ESP,2661,M,1995,4,1b184,1b52,1w174,1w75,0b187,17,14.5,2
+223,Eric,Hansen,CAN,2506,M,1992,4,1b95,0.5b219,1w210,1b194,0.5w110,16.5,14.5,2
+219,Kirk,Ghazarian,USA,2509,M,2006,4,1b91,0.5w223,1b231,0.5w68,1w104,16,14,2
+234,Matthew,Sadler,ENG,2497,M,1974,4,1w106,1b244,1b191,1w123,0b230,16,14,2
+141,Emilio,Cordova,PER,2579,M,1991,4,1b13,0.5w145,1b90,0.5b97,1w174,15.5,13,2
+75,Ivan,Saric,CRO,2644,M,1990,4,1w203,1w71,1b186,0b56,1w49,15.5,13,1
+97,Aryan,Tari,NOR,2622,M,1999,4,1w225,1w93,0.5b252,0.5w141,1b45,15,14,1
+235,Nigel,Short,ENG,2496,M,1965,4,1b107,1w239,0.5w205,0.5b53,1w150,15,13.5,1
+110,Ivan,Cheparinov,BUL,2609,M,1986,4,1b238,1w114,0.5b158,1w220,0.5b223,15,12.5,1
+168,Sebastian Felipe,Sanchez,COL,2553,M,1989,4,0.5w40,1b167,1b160,1w19,0.5b135,14.5,12.5,2
+53,Nikita,Vitiugov,ENG,2663,M,1987,4,0.5w181,1b60,1w72,0.5w235,1b30,14,12.5,2
+96,Benjamin,Gledura,HUN,2623,M,1999,4,1b224,1w98,0b104,1w4,1b227,14,11.5,2
+135,Luis Paulo,Supi,BRA,2585,M,1996,4,1b7,1b129,0.5b171,1b76,0.5w168,13.5,12,3
+248,Sarasadat,Khademalsharieh,ESP,2465,F,1997,4,0.5w120,1b250,1b50,0.5w138,1b140,13.5,12,3
+138,Rodrigo,Vasquez Schroeder,CHI,2582,M,1969,4,1w10,0.5w134,1w33,0.5b248,1b121,13,11.5,1
+38,Teimour,Radjabov,AZE,2689,M,1987,3.5,1b166,1w48,0.5b68,1w255,0w8,18.5,15.5,1
+158,Axel,Bachmann,PAR,2562,M,1989,3.5,1w30,1b162,0.5w110,1w101,0b252,16.5,15,1
+68,Nils,Grandelius,SWE,2651,M,1993,3.5,1b196,1w70,0.5w38,0.5b219,0.5w123,16.5,14,1
+151,Carlos Daniel,Albornoz Cabrera,CUB,2569,M,2000,3.5,0.5b23,1w152,1w139,0.5b115,0.5w109,16.5,14,0
+165,Cristhian Camilo,Rios,COL,2556,M,1993,3.5,0.5b37,1b163,1b185,0w252,1b220,15,13,3
+169,Wenjun,Ju,CHN,2553,F,1991,3.5,0.5b41,1w170,1b14,0.5b27,0.5w255,15,13,1
+109,Baadur,Jobava,GEO,2610,M,1983,3.5,1w237,1b113,1w150,0w230,0.5b151,14.5,13.5,1
+65,Daniil,Dubov,RUS,2654,M,1996,3.5,0.5w193,1b74,1w87,1b128,0b205,14.5,13,2
+115,David,Navara,CZE,2604,M,1985,3.5,0.5w243,1b117,1w214,0.5w151,0.5b37,14.5,13,1
+101,Rauf,Mamedov,AZE,2618,M,1988,3.5,1w229,1b105,0.5w194,0b158,1w70,14.5,12.5,1
+123,Yifan,Hou,CHN,2596,F,1994,3.5,1w251,1w121,1w21,0b234,0.5b68,14.5,12.5,0
+91,Alexei,Shirov,ESP,2628,M,1972,3.5,0w219,1b88,1w103,1w48,0.5b217,14,12.5,1
+255,Alexandra,Kosteniuk,SUI,2440,F,1984,3.5,1b127,1w3,1w9,0b38,0.5b169,14,12,1
+85,Abhimanyu,Mishra,USA,2634,M,2009,3.5,0.5w213,0.5b86,1w42,1w24,0.5b216,14,12,0
+23,Richard,Rapport,HUN,2718,M,1996,3.5,0.5w151,0.5b24,0.5b11,1w211,1b171,14,11.5,1
+210,Bassem,Amin,EGY,2517,M,1988,3.5,0.5w82,1b212,0b223,1w112,1b164,13.5,12,2
+105,Eltaj,Safarli,AZE,2614,M,1992,3.5,1w233,0w101,1b162,0.5b190,1w82,13.5,12,1
+191,Milos,Perunovic,SRB,2534,M,1984,3.5,1b63,1w201,0w234,0.5b186,1w90,13.5,12,1
+152,Luis Ernesto,Quesada Perez,CUB,2568,M,1999,3.5,0.5w24,0b151,1w170,1w120,1b198,13.5,11.5,1
+37,Vladimir,Fedoseev,SLO,2691,M,1995,3.5,0.5w165,1w35,1b82,0.5b45,0.5w115,13,12.5,1
+208,Anna,Muzychuk,UKR,2518,F,1990,3.5,0w80,1b207,1b161,1b39,0.5w218,13,11.5,3
+20,Yagiz Kaan,Erdogmus,TUR,2719,M,2011,3.5,1b148,0.5b18,0.5w80,1b122,0.5w27,13,11,2
+217,Brandon,Jacobson,USA,2510,M,2003,3.5,0.5b89,0.5b215,1b245,1w5,0.5w91,13,11,1
+243,Mark,Hebden,ENG,2489,M,1958,3.5,0.5b115,0.5w245,0.5w215,1b93,1w11,13,11,1
+19,M. Amin,Tabatabaei,IRI,2720,M,2001,3.5,0.5w147,1b16,1w81,0b168,1b154,12.5,11.5,2
+76,Ruslan,Ponomariov,UKR,2643,M,1983,3.5,1b204,0.5b72,1b112,0w135,1w181,12.5,11,2
+175,Emre,Can,TUR,2548,M,1990,3.5,1b47,0.5w185,1b145,0.5w227,0.5w166,12.5,11,2
+27,Shakhriyar,Mamedyarov,AZE,2709,M,1985,3.5,1w155,0.5b33,1b247,0.5w169,0.5b20,12.5,11,1
+81,Gabriel,Sargissian,ARM,2638,M,1983,3.5,1w209,0.5w79,0b19,1b215,1w153,12.5,11,1
+216,Christopher,Yoo,USA,2511,M,2006,3.5,1w88,0.5b220,0.5b79,1w134,0.5w85,12.5,11,0
+166,Alonso,Zapata,COL,2555,M,1958,3.5,0w38,1b176,1b159,1w21,0.5b175,11.5,11,2
+218,Mariya,Muzychuk,UKR,2510,F,1992,3.5,0w90,1b209,1b10,1w83,0.5b208,11.5,10,2
+241,Lorin,D'Costa,ENG,2491,M,1984,3.5,0b113,1w242,0.5b249,1w236,1b200,11,9.5,1
+13,Jan-Krzysztof,Duda,POL,2741,M,1998,3.5,0w141,1b17,1b225,0.5w196,1w29,10.5,10.5,2
+61,Rustam,Kasimdzhanov,UZB,2655,M,1979,3.5,0w189,1w59,1b54,0.5b29,1w240,10.5,9,1
+144,Miguel,Illescas Cordoba,ESP,2576,M,1965,3.5,0.5w16,0.5b147,1w156,0.5b198,1w118,9,8,0
+104,Vasif,Durarbayli,AZE,2615,M,1992,3,1b232,1b100,1w96,0w187,0b219,18,16,2
+49,Pavel,Eljanov,UKR,2665,M,1983,3,1w177,1b55,1w67,0b8,0b75,17.5,15,1
+128,Andres,Rodriguez Vila,URU,2592,M,1973,3,1b256,1b118,0w8,0w65,1b57,16,13.5,3
+190,Ivan,Ivanisevic,SRB,2535,M,1977,3,1w62,1b192,0b187,0.5w105,0.5w173,15,13.5,1
+45,Munirethinam,Pranesh,IND,2673,M,2006,3,0.5w173,1b44,1b25,0.5w37,0w97,15,13,2
+121,Szymon,Gumularz,POL,2598,M,2001,3,1w249,0b123,1w113,1b80,0w138,15,13,1
+24,Jorden,Van Foreest,NED,2715,M,1999,3,0.5b152,0.5w23,1w2,0b85,1w122,15,13,0
+174,Vahap,Sanal,TUR,2549,M,1998,3,1w46,1w164,0b56,1b9,0b141,14.5,13.5,1
+4,Javokhir,Sindarov,UZB,2782,M,2005,3,1b132,0w8,1w179,0b96,1b18,14.5,13,2
+194,Momchil,Nikolov,BUL,2531,M,1985,3,1w66,1b206,0.5b101,0w223,0.5w79,14.5,13,1
+80,Francisco,Vallejo Pons,ESP,2639,M,1982,3,1b208,0.5w90,0.5b20,0w121,1b189,14.5,12.5,2
+150,Juan Carlos,Gonzalez Zamora,MEX,2570,M,1968,3,1w22,1b154,0b109,1w189,0b235,14.5,12.5,1
+173,Mustafa,Yilmaz,TUR,2550,M,1992,3,0.5b45,0.5w172,1b193,0.5w70,0.5b190,14.5,12,1
+79,Jonas Buhl,Bjerre,DEN,2640,M,2004,3,1w207,0.5b81,0.5w216,0.5w154,0.5b194,14,12.5,0
+72,Maxim,Matlakov,RUS,2647,M,1991,3,1b200,0.5w76,0b53,0.5w18,1b134,14,12,2
+172,Alder,Escobar Forero,COL,2551,M,1977,3,0.5w44,0.5b173,1w202,0.5w164,0.5w14,14,11.5,0
+30,Yangyi,Yu,CHN,2705,M,1994,3,0b158,1w31,1b46,1b67,0w53,13.5,12.5,2
+227,Shawn,Rodrigue-Lemieux,CAN,2503,M,2004,3,1b99,0.5w231,1b253,0.5b175,0w96,13.5,12,2
+186,Mladen,Palac,CRO,2539,M,1971,3,1w58,1w182,0w75,0.5w191,0.5b213,13.5,12,0
+140,Jorge,Cori,PER,2580,M,1995,3,0.5w12,1b142,0.5b122,1b98,0w248,13.5,11.5,2
+14,Viswanathan,Anand,IND,2739,M,1969,3,0.5b142,1b12,0w169,1w106,0.5b172,13.5,11.5,1
+196,Hristos,Banikas,GRE,2529,M,1978,3,0w68,1b195,1w238,0.5b13,0.5b12,13,12.5,1
+124,Niclas,Huschenbeth,GER,2596,M,1992,3,0b252,1w119,0.5w206,1w247,0.5b55,13,11.5,0
+5,Nodirbek,Abdusattorov,UZB,2772,M,2004,3,1w133,0b9,1w15,0b217,1b3,13,11,1
+193,Kiril,Georgiev,BUL,2532,M,1965,3,0.5b65,0.5w202,0w173,1b225,1b244,12.5,11.5,2
+9,Vincent,Keymer,GER,2761,M,2004,3,1w137,1w5,0b255,0w174,1w231,12.5,11.5,0
+12,Arjun,Erigaisi,IND,2746,M,2003,3,0.5b140,0w14,1b32,1b239,0.5w196,12.5,11,2
+41,Andrey,Esipenko,RUS,2683,M,2002,3,0.5w169,0.5b42,0.5w86,0.5w253,1b26,12.5,10.5,1
+48,Haik M.,Martirosyan,ARM,2669,M,2000,3,1b176,0b38,1w63,0b91,1w25,12,11.5,1
+102,Nijat,Abasov,AZE,2617,M,1995,3,0b230,0w103,1b107,1w207,1b42,12,10.5,2
+212,Bilel,Bellahcene,ALG,2515,M,1998,3,0.5w84,0w210,1b204,0.5w108,1b180,12,10.5,2
+55,Bogdan-Daniel,Deac,ROU,2661,M,2001,3,1w183,0w49,1b129,0.5w181,0.5w124,12,10.5,1
+203,Tamir,Nabaty,ISR,2523,M,1991,3,0b75,0.5w204,0.5w184,1b103,1w192,12,10.5,1
+233,Nana,Dzagnidze,GEO,2498,F,1987,3,0b105,0.5w232,1w228,1w229,0.5b73,11.5,10.5,0
+213,Kenny,Solomon,RSA,2514,M,1979,3,0.5b85,0w214,1b6,1w160,0.5w186,11.5,10,1
+202,Maxim,Rodshtein,ISR,2524,M,1989,3,0.5w74,0.5b193,0b172,1w28,1w31,11.5,10,0
+67,Alexander,Grischuk,RUS,2652,M,1983,3,1w195,1b69,0b49,0w30,1b21,11,10.5,2
+100,Pouya,Idani,IRI,2619,M,1995,3,1b228,0w104,0.5w244,0.5b250,1w89,10.5,9.5,1
+36,Aydin,Suleymanli,AZE,2692,M,2005,3,0b164,0.5b34,0.5b94,1w58,1b179,10.5,9,1
+73,Samuel,Shankland,USA,2646,M,1991,3,0w201,1b77,0.5b26,1w34,0.5w233,9.5,8.5,1
+90,Boris,Gelfand,ISR,2629,M,1968,2.5,1b218,0.5b80,0w141,1w185,0b191,16,14,1
+220,Brewington,Hardaway,USA,2508,M,2009,2.5,1w92,0.5w216,1b240,0b110,0w165,15,13.5,1
+70,Ray,Robson,USA,2649,M,1994,2.5,1b198,0b68,1w52,0.5b173,0b101,15,12.5,1
+222,Arthur,Guo,USA,2507,M,2006,2.5,1w94,0b230,0.5w254,0.5b87,0.5b33,15,12.5,0
+171,Jaime,Cuartas,COL,2552,M,1975,2.5,1b43,1b159,0.5w135,0b205,0w23,14.5,14,2
+82,Alexander,Donchenko,GER,2637,M,1998,2.5,0.5b210,1w84,0w37,1b214,0b105,14.5,13,1
+33,Veselin,Topalov,BUL,2695,M,1975,2.5,1w161,0.5w27,0b138,0.5b231,0.5w222,14.5,12.5,0
+164,Joshua,Ruiz Castillo,COL,2557,M,1997,2.5,1w36,0b174,1w192,0.5b172,0w210,14.5,12.5,0
+98,Johan-Sebastian,Christiansen,NOR,2621,M,1998,2.5,1b226,0b96,1b114,0w140,0.5w52,14.5,12,2
+254,Zhansaya,Abdumalik,KAZ,2445,F,2000,2.5,1w126,0w252,0.5b222,0.5w86,0.5w139,14.5,12,0
+211,Adham,Fawzy,EGY,2516,M,2000,2.5,1b83,0b205,0.5w3,0b23,1w214,14,12.5,1
+181,Denis,Kadric,MNE,2543,M,1995,2.5,0.5b53,1w188,0.5w134,0.5b55,0b76,13.5,12.5,0
+93,Jules,Moussard,FRA,2626,M,1995,2.5,1w221,0b97,0.5b71,0w243,1b112,13.5,12,1
+11,Anish,Giri,NED,2747,M,1994,2.5,0.5w139,0.5b2,0.5w23,1w50,0b243,13.5,12,0
+250,Elisabeth,Paehtz,GER,2458,F,1985,2.5,0.5w122,0w248,1b178,0.5w100,0.5b249,13.5,11.5,1
+71,Shant,Sargsyan,ARM,2648,M,2002,2.5,1w199,0b75,0.5w93,0.5w25,0.5b86,13.5,11.5,0
+249,Nino,Batsiashvili,GEO,2461,F,1987,2.5,0b121,1w246,0.5w241,0.5b146,0.5w250,13.5,11.5,0
+39,Awonder,Liang,USA,2685,M,2003,2.5,0.5w167,1b40,0.5b29,0w208,0.5b87,13.5,11,1
+120,Pawel,Teclaf,POL,2599,M,2003,2.5,0.5b248,0w122,1w142,0b152,1b147,13,11.5,1
+154,Omar,Almeida Quintana,CUB,2566,M,1981,2.5,1w26,0w150,1b182,0.5b79,0w19,13,11.5,1
+86,S.L.,Narayanan,IND,2633,M,1998,2.5,0.5b214,0.5w85,0.5b41,0.5b254,0.5w71,13,11.5,0
+198,Dimitrios,Mastrovasilis,GRE,2527,M,1983,2.5,0w70,1b197,1b180,0.5w144,0w152,12.5,11.5,2
+238,Ameet,Ghasi,ENG,2493,M,1987,2.5,0w110,1b237,0b196,1w159,0.5b184,12.5,11.5,1
+29,Parham,Maghsoodloo,IRI,2705,M,2000,2.5,0.5w157,1b32,0.5w39,0.5w61,0b13,12.5,11,1
+245,Harika,Dronavalli,IND,2482,F,1991,2.5,0.5b117,0.5b243,0w217,0.5w10,1b162,12.5,11,1
+184,Zdenko,Kozul,CRO,2540,M,1966,2.5,0w56,0.5b183,0.5b203,1w182,0.5w238,12.5,11,0
+87,Raunak,Sadhwani,IND,2632,M,2005,2.5,0.5w215,1b89,0b65,0.5w222,0.5w39,12.5,10.5,1
+117,Viktor,Laznicka,CZE,2602,M,1988,2.5,0.5w245,0w115,1b130,0.5b89,0.5w253,12.5,10.5,1
+139,Julio,Granda Zuniga,PER,2581,M,1967,2.5,0.5b11,1w130,0b151,0.5w26,0.5b254,12.5,10.5,0
+118,Kacper,Piorun,POL,2601,M,1991,2.5,1b246,0w128,1b136,0.5w153,0b144,12,11,2
+52,Peter,Leko,HUN,2663,M,1979,2.5,1b180,0w56,0b70,1w136,0.5b98,12,11,1
+206,Avital,Boruchovsky,ISR,2520,M,1997,2.5,1w78,0w194,0.5b124,0.5b256,0.5w148,12,11,0
+114,Mircea-Emilian,Parligras,ROU,2605,M,1980,2.5,1b242,0b110,0w98,0.5w162,1b10,12,10.5,2
+167,Roberto,Garcia Pantoja,COL,2554,M,1992,2.5,0.5b39,0w168,0.5w157,0.5w44,1b201,12,10.5,1
+253,Gunay,Mammadzada,AZE,2448,F,2000,2.5,1b125,0.5b247,0w227,0.5b41,0.5b117,12,10.5,1
+44,Chithambaram,Aravindh,IND,2673,M,1999,2.5,0.5b172,0w45,0.5w28,0.5b167,1w50,12,10.5,0
+256,Irina,Krush,USA,2393,F,1983,2.5,0w128,1b251,0.5b239,0.5w206,0.5w199,12,10,1
+145,Eduardo,Iturrizaga Bonelli,ESP,2575,M,1989,2.5,1b17,0.5b141,0w175,0w240,1b247,11.5,11.5,2
+148,Manuel,Leon Hoyos,MEX,2572,M,1989,2.5,0w20,1b149,0.5b146,0.5w69,0.5b206,11.5,11,1
+200,Evgeny,Postny,ISR,2525,M,1981,2.5,0w72,0.5b199,1b188,1w131,0w241,11.5,10.5,1
+40,Samuel,Sevian,USA,2684,M,2000,2.5,0.5b168,0w39,0.5b51,1w16,0.5b84,11.5,10.5,0
+161,Jiner,Zhu,CHN,2559,F,2002,2.5,0b33,1b155,0w208,0.5w2,1b236,11.5,10,2
+63,Radoslaw,Wojtaszek,POL,2654,M,1987,2.5,0w191,1b62,0b48,0.5w129,1w131,11.5,10,1
+240,Vaishali,Rameshbabu,IND,2492,F,2001,2.5,0.5w112,1w236,0w220,1b145,0b61,11.5,10,1
+242,Keith,Arkell,ENG,2490,M,1961,2.5,0w114,0b241,1w246,0.5w221,1b92,11.5,10,1
+2,Hikaru,Nakamura,USA,2792,M,1987,2.5,0.5b130,0.5w11,0b24,0.5b161,1w156,11.5,10,0
+84,Max,Warmerdam,NED,2635,M,2000,2.5,0.5b212,0b82,1w60,0.5b179,0.5w40,11.5,10,0
+146,Daniil,Yuffa,ESP,2574,M,1997,2.5,0w18,1b143,0.5w148,0.5w249,0.5b22,11.5,9.5,1
+83,Ediz,Gurel,TUR,2636,M,2008,2.5,0w211,1b78,1w132,0b218,0.5w177,11,10,1
+69,Xiangzhi,Bu,CHN,2650,M,1985,2.5,1w197,0w67,0.5b106,0.5b148,0.5w108,11,10,0
+153,Yasser,Quesada Perez,CUB,2567,M,1992,2.5,0.5b25,0.5w156,1w147,0.5b118,0b81,11,9.5,0
+199,Stamatis,Kourkoulos-Arditis,GRE,2526,M,1998,2.5,0b71,0.5w200,0.5b221,1w183,0.5b256,11,9.5,0
+163,Esteban,Valderrama Quiceno,COL,2558,M,1993,2.5,0.5b35,0w165,0.5b125,1w95,0.5b226,10.5,10,0
+15,Leinier,Dominguez Perez,USA,2732,M,1983,2.5,1w143,0b21,0b5,0.5w251,1b132,10.5,9,1
+22,Levon,Aronian,USA,2719,M,1982,2.5,0b150,0w26,1b7,1w54,0.5w146,10.5,9,1
+94,Laurent,Fressinet,FRA,2625,M,1981,2.5,0b222,0.5b92,0.5w36,0.5b125,1b157,10.5,9,1
+224,Aman,Hambleton,CAN,2505,M,1992,2.5,0w96,0.5b221,0b229,1w176,1w99,10,9.5,0
+108,Mukhammadzokhid,Suyarov,UZB,2611,M,2009,2.5,0.5b236,0w112,1w99,0.5b212,0.5b69,10,8.5,0
+126,Daniel,Fridman,GER,2594,M,1976,2.5,0b254,0.5w125,0.5b183,0.5w133,1b6,9.5,8,1
+57,Pentala,Harikrishna,IND,2659,M,1986,2.5,0w185,0.5b58,1b35,1w116,0w128,9,8.5,1
+177,Alexander,Ipatov,TUR,2546,M,1993,2.5,0b49,0w180,1w149,1b237,0.5b83,9,8.5,1
+226,Razvan,Preotu,CAN,2504,M,1999,2.5,0w98,0b225,1b197,1w137,0.5w163,8,7,1
+18,Sarin,Nihal,IND,2720,M,2004,2,1b146,0.5w20,0w230,0.5b72,0w4,17,14.5,1
+189,Robert,Markus,SRB,2536,M,1983,2,1b61,0b187,1b201,0b150,0w80,16,14.5,2
+215,Andrew,Woodward,USA,2512,M,2010,2,0.5b87,0.5w217,0.5b243,0w81,0.5w106,15,13,0
+134,Alexandr,Fier,BRA,2586,M,1988,2,1w6,0.5b138,0.5b181,0b216,0w72,14.5,13,0
+231,Gawain,Jones,ENG,2499,M,1987,2,1b103,0.5b227,0w219,0.5w33,0b9,14.5,12.5,1
+122,Dmitrij,Kollars,GER,2597,M,1999,2,0.5b250,1b120,0.5w140,0w20,0b24,14.5,12,1
+185,Zhongyi,Tan,CHN,2540,F,1991,2,1b57,0.5b175,0w165,0b90,0.5w113,14,12,1
+244,Divya,Deshmukh,IND,2488,F,2005,2,1w116,0w234,0.5b100,0.5b3,0w193,14,12,0
+113,Constantin,Lupulescu,ROU,2606,M,1984,2,1w241,0w109,0b121,0.5w147,0.5b185,13.5,12,0
+26,Dommaraju,Gukesh,IND,2710,M,2006,2,0b154,1b22,0.5w73,0.5b139,0w41,13.5,11,1
+21,Ian,Nepomniachtchi,RUS,2719,M,1990,2,1w149,1w15,0b123,0b166,0w67,13,12.5,0
+42,Venkatesh,Pranav,IND,2679,M,2006,2,0.5b170,0.5w41,0b85,1b66,0w102,13,11.5,1
+89,Gata,Kamsky,USA,2630,M,1974,2,0.5w217,0w87,1b74,0.5w117,0b100,13,11.5,1
+129,Sandro,Mareco,ARG,2591,M,1987,2,1b1,0w135,0w55,0.5b63,0.5w160,13,11.5,1
+106,Shamsiddin,Vokhidov,UZB,2613,M,2002,2,0b234,1w107,0.5w69,0b14,0.5b215,13,11.5,0
+25,Dmitry,Andreikin,FID,2714,M,1990,2,0.5w153,1b28,0w45,0.5b71,0b48,13,11,1
+103,Gadir,Guseinov,AZE,2616,M,1986,2,0w231,1b102,0b91,0w203,1w225,12.5,11.5,1
+3,Fabiano,Caruana,USA,2783,M,1992,2,1w131,0b255,0.5b211,0.5w244,0w5,12.5,11,0
+239,Shreyas,Royal,ENG,2492,M,2009,2,1b111,0b235,0.5w256,0w12,0.5b232,12,11.5,1
+229,Nikolay,Noritsyn,CAN,2501,M,1991,2,0b101,0.5w228,1w224,0b233,0.5b34,12,11,0
+180,Nikita,Petrov,MNE,2544,M,1996,2,0w52,1b177,0w198,1b51,0w212,12,10.5,2
+160,Sergio,Barrientos,COL,2560,M,1986,2,0.5w32,1b157,0w168,0b213,0.5b129,12,10.5,1
+142,Cristhian,Cruz,PER,2578,M,1992,2,0.5w14,0w140,0b120,1w32,0.5w59,12,10.5,0
+179,Aleksandra,Goryachkina,FID,2545,F,1998,2,0.5b51,1w178,0b4,0.5w84,0w36,12,10.5,0
+125,Liviu-Dieter,Nisipeanu,ROU,2595,M,1976,2,0w253,0.5b126,0.5w163,0.5w94,0.5b251,12,10,0
+221,Koneru,Humpy,IND,2508,F,1987,2,0b93,0.5w224,0.5w199,0.5b242,0.5b116,12,10,0
+59,Frederik,Svane,GER,2657,M,2004,2,0w187,0b61,0.5b43,1w35,0.5b142,11.5,11,0
+159,Jose Fernando,Cubas,PAR,2561,M,1981,2,1b31,0w171,0w166,0b238,1b136,11.5,10.5,2
+170,Tingjie,Lei,CHN,2552,F,1997,2,0.5w42,0b169,0b152,0.5w204,1w46,11.5,10.5,0
+251,Alina,Kashlinskaya,POL,2456,F,1993,2,0b123,0w256,1w17,0.5b15,0.5w125,10.5,10.5,0
+34,Hao,Wang,CHN,2694,M,1989,2,0b162,0.5w36,1b64,0b73,0.5w229,10.5,9.5,1
+95,Erwin,L'Ami,NED,2624,M,1985,2,0w223,0.5b99,0.5w92,0b163,1b16,10.5,9.5,1
+31,Nodirbek,Yakubboev,UZB,2701,M,2002,2,0w159,0b30,1w78,1w62,0b202,10.5,9.5,0
+130,Alan,Pichot,ESP,2590,M,1998,2,0.5w2,0b139,0w117,1w188,0.5b178,10.5,9.5,0
+192,Luka,Budisavljevic,SRB,2533,M,2004,2,1w64,0w190,0b164,1w46,0b203,10.5,9.5,0
+232,Luke,McShane,ENG,2498,M,1984,2,0w104,0.5b233,0.5b16,0.5w201,0.5w239,10.5,9.5,0
+28,Maxime,Vachier-Lagrave,FRA,2707,M,1990,2,0.5b156,0w25,0.5b44,0b202,1w237,10,9,0
+133,Faustino,Oro,ARG,2587,M,2013,2,0b5,0w132,1b111,0.5b126,0.5w143,9.5,9,1
+143,Jaime,Santos Latasa,ESP,2577,M,1996,2,0b15,0w146,0.5w176,1b1,0.5b133,9,8.5,1
+246,Polina,Shuvalova,FID,2475,F,2001,2,0w118,0b249,0b242,1w111,1b137,9,8.5,1
+178,Evgeny,Tomashevsky,RUS,2545,M,1987,2,0.5w50,0b179,0w250,1b228,0.5w130,9,8,1
+116,Thai Dai Van,Nguyen,CZE,2603,M,2001,2,0b244,1w111,0.5b131,0b57,0.5w221,8.5,8,0
+127,Georg,Meier,URU,2593,M,1987,2,0w255,0b131,0w137,1w77,1b64,8,7,1
+112,Kirill,Shevchenko,ROU,2607,M,2002,1.5,0.5b240,1b108,0w76,0b210,0w93,14.5,12,1
+10,Alireza,Firouzja,FRA,2757,M,2003,1.5,0b138,1w7,0w218,0.5b245,0w114,14,12.5,0
+147,Maksim,Chigaev,ESP,2573,M,1996,1.5,0.5b19,0.5w144,0b153,0.5b113,0w120,14,12,0
+162,Santiago,Avila Pavas,COL,2559,M,2004,1.5,1w34,0w158,0w105,0.5b114,0w245,14,12,0
+214,Daniel,Cawdery,RSA,2513,M,1982,1.5,0.5w86,1b213,0b115,0w82,0b211,14,11.5,1
+247,Carissa,Yip,USA,2469,F,2003,1.5,1b119,0.5w253,0w27,0b124,0w145,13,11.5,1
+204,Ilia,Smirin,ISR,2522,M,1968,1.5,0w76,0.5b203,0w212,0.5b170,0.5b183,13,11.5,0
+201,Bibisara,Assaubayeva,KAZ,2525,F,2004,1.5,1b73,0b191,0w189,0.5b232,0w167,13,11,1
+207,Ori,Kobo,ISR,2519,M,1997,1.5,0b79,0w208,1b209,0b102,0.5b58,12.5,11,1
+50,David W L,Howell,ENG,2665,M,1990,1.5,0.5b178,1w51,0w248,0b11,0b44,12.5,11,0
+236,Ravi,Haria,ENG,2495,M,1999,1.5,0.5w108,0b240,1w1,0b241,0w161,12.5,11,0
+156,Yuniesky,Quesada Perez,USA,2564,M,1984,1.5,0.5w28,0.5b153,0b144,0.5w132,0b2,12,10.5,0
+183,Marin,Bosiocic,CRO,2541,M,1988,1.5,0b55,0.5w184,0.5w126,0b199,0.5w204,12,10.5,0
+132,Diego,Flores,ARG,2588,M,1982,1.5,0w4,1b133,0b83,0.5b156,0w15,11.5,10,1
+58,Murali,Karthikeyan,IND,2658,M,1999,1.5,0b186,0.5w57,0.5b66,0b36,0.5w207,11.5,10,0
+88,Vasyl,Ivanchuk,UKR,2631,M,1969,1.5,0b216,0w91,0.5b47,0.5b60,0.5w182,11.5,10,0
+99,Bardiya,Daneshvar,IRI,2620,M,2006,1.5,0w227,0.5w95,0b108,1w74,0b224,11.5,10,0
+107,Jakhongir,Vakhidov,UZB,2612,M,1995,1.5,0w235,0b106,0w102,1b195,0.5w60,11,10.5,1
+92,Michael,Adams,ENG,2627,M,1971,1.5,0b220,0.5w94,0.5b95,0.5w157,0w242,11,9.5,0
+157,Neuris,Delgado Ramirez,PAR,2563,M,1981,1.5,0.5b29,0w160,0.5b167,0.5b92,0w94,11,9.5,0
+182,Ante,Brkic,CRO,2542,M,1988,1.5,1w54,0b186,0w154,0b184,0.5b88,11,9.5,0
+131,Fernando,Peralta,ARG,2589,M,1979,1.5,0b3,1w127,0.5w116,0b200,0b63,11,9,0
+74,Rasmus,Svane,GER,2645,M,1997,1.5,0.5b202,0w65,0w89,0b99,1b35,10.5,10,1
+60,Grigoriy,Oparin,USA,2656,M,1997,1.5,0.5b188,0w53,0b84,0.5w88,0.5b107,10.5,9.5,0
+54,Mahammad,Muradli,AZE,2662,M,2003,1.5,0b182,1w47,0w61,0b22,0.5w66,10.5,9,0
+155,Lazaro,Bruzon Batista,USA,2565,M,1982,1.5,0b27,0w161,0.5b119,0.5w47,0.5w62,10.5,9,0
+32,Hans Moke,Niemann,USA,2697,M,2003,1.5,0.5b160,0w29,0w12,0b142,1b176,10,9.5,1
+209,Ahmed,Adly,EGY,2518,M,1987,1.5,0b81,0w218,0w207,0.5w197,1b149,10,9.5,1
+62,Jose Eduardo,Martinez Alcantara,MEX,2654,M,1999,1.5,0b190,0w63,1w77,0b31,0.5b155,10,9,0
+7,Rameshbabu,Praggnanandhaa,IND,2763,M,2005,1.5,0w135,0b10,0w22,1w17,0.5w51,9.5,9.5,0
+6,Wesley,So,USA,2771,M,1993,1.5,0b134,0.5w1,0w213,1b43,0w126,9.5,9,1
+47,Jeffery,Xiong,USA,2671,M,2000,1.5,0w175,0b54,0.5w88,0.5b155,0.5w119,9.5,8,0
+51,Volodar,Murzin,FID,2663,M,2006,1.5,0.5w179,0b50,0.5w40,0w180,0.5b7,9.5,8,0
+66,Vladislav,Artemiev,RUS,2653,M,1998,1.5,0b194,0.5b64,0.5w58,0w42,0.5b54,9,8,0
+119,Mateusz,Bartel,POL,2600,M,1985,1.5,0w247,0b124,0.5w155,0.5w64,0.5b47,8.5,7.5,0
+1,Magnus,Carlsen,NOR,2823,M,1990,1.5,0w129,0.5b6,0b236,0w143,1w43,7.5,7,0
+225,Kateryna,Lagno,RUS,2505,F,1989,1,0b97,1w226,0w13,0w193,0b103,15,13,0
+16,Quang Liem,Le,VIE,2732,M,1991,1,0.5b144,0w19,0.5w232,0b40,0w95,13.5,11.5,0
+136,Krikor Sevag,Mekhitarian,BRA,2584,M,1986,1,0w8,1b137,0w118,0b52,0w159,13,12,1
+77,Anton,Korobov,UKR,2642,M,1985,1,0w205,0w73,0b62,0b127,1b17,11,11,1
+237,Daniel,Fernandez,ENG,2494,M,1995,1,0b109,0w238,1w195,0w177,0b28,11,10.5,0
+228,Evgeny,Bareev,CAN,2502,M,1966,1,0w100,0.5b229,0b233,0w178,0.5w188,11,10,0
+46,Matthias,Bluebaum,GER,2671,M,1997,1,0b174,1w43,0w30,0b192,0b170,10.5,10,0
+137,Cristobal,Henriquez Villagra,CHI,2583,M,1996,1,0b9,0w136,1b127,0b226,0w246,10.5,9.5,1
+197,Ioannis,Papaioannou,GRE,2528,M,1976,1,0b69,0w198,0w226,0.5b209,0.5w78,10,9,0
+188,Aleksandar,Indjic,SRB,2537,M,1995,1,0.5w60,0b181,0w200,0b130,0.5b228,9.5,8.5,0
+64,Alexander,Morozevich,RUS,2654,M,1977,1,0b192,0.5w66,0w34,0.5b119,0w127,9,7.5,0
+78,Etienne,Bacrot,FRA,2641,M,1983,1,0b206,0w83,0b31,0.5w149,0.5b197,8.5,8,0
+176,Dragan,Solak,TUR,2547,M,1980,0.5,0w48,0w166,0.5b143,0b224,0w32,12.5,11,0
+35,Santosh Gujrathi,Vidit,IND,2693,M,1994,0.5,0.5w163,0b37,0w57,0b59,0w74,12,10.5,0
+149,Gilberto,Hernandez Guerrero,MEX,2571,M,1970,0.5,0b21,0w148,0b177,0.5b78,0w209,9.5,8.5,0
+195,Martin,Petrov,BUL,2530,M,2000,0.5,0b67,0w196,0b237,0w107,0.5w111,9,8.5,0
+111,Arkadi,Naiditsch,BUL,2608,M,1985,0.5,0w239,0b116,0w133,0b246,0.5b195,8.5,8,0
+43,Alexey,Sarana,SRB,2679,M,2000,0.5,0w171,0b46,0.5w59,0w6,0b1,8.5,7.5,0
+17,Liren,Ding,CHN,2723,M,1992,0,0w145,0w13,0b251,0b7,0w77,10.5,9.5,0

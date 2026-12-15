@@ -1,225 +1,321 @@
-import pandas as pd
-import matplotlib.pyplot as plt
-import numpy as np
-import ordenar_lista as ol
+# ============================================================================
+#  CHESS SWISS MANAGER (consola)
+# ============================================================================
+import csv
 import random
-import os 
+from dataclasses import dataclass, field
+from pathlib import Path
+import pandas as pd
+import ordenar_lista as ol
 
-#FUNCIONES
+CARPETA = Path(".")
+SALIDA = CARPETA / "output"
+ANIO_ACTUAL = 2026
+ANCHO = 84
 
-def leer_rondas(ultima_ronda):
-    jugadores = {}
 
-    for numero in range(1, ultima_ronda + 1):
-        ronda = pd.read_csv(f"output/ronda_{numero}_resultados.csv")
+def parsear(anotacion):
+    """'1w16' -> (1.0, 'w', 16); 'BYE' -> (1.0, '', 0)."""
+    if anotacion == "BYE":
+        return 1.0, "", 0
+    sep = "w" if "w" in anotacion else "b"
+    i = anotacion.find(sep)
+    return float(anotacion[:i]), anotacion[i], int(anotacion[i + 1:])
 
-        for indice, fila in ronda.iterrows():
-            blancas = int(fila["No. B"])
-            if blancas not in jugadores:
-                jugadores[blancas] = {"puntos": 0, "colores": "", "rivales": [], "bye": False}
 
-            if pd.isna(fila["No. N"]):
-                jugadores[blancas]["bye"] = True
-                jugadores[blancas]["puntos"] += 1
-                continue
+def marcador(res):
+    return "1-0" if res == 1.0 else ("0.5-0.5" if res == 0.5 else "0-1")
 
-            jugadores[blancas]["colores"] += "B"
 
-            negras = int(fila["No. N"])
-            if negras not in jugadores:
-                jugadores[negras] = {"puntos": 0, "colores": "", "rivales": [], "bye": False}
-            jugadores[negras]["colores"] += "N"
+@dataclass
+class Jugador:
+    ranking_inicial: int = 0
+    nombres: str = ""
+    apellidos: str = ""
+    federacion: str = ""
+    elo: int = 0
+    sexo: str = " "
+    anio_nacimiento: int = 0
+    puntos: float = 0.0
+    historial: list = field(default_factory=list)
+    buchholz: float = 0.0
+    cortado: float = 0.0
+    vict_negras: int = 0
 
-            jugadores[negras]["rivales"].append(blancas)
-            jugadores[blancas]["rivales"].append(negras)
+    def nombre(self):
+        return f"{self.nombres} {self.apellidos}".strip()
 
-            resultado = fila["Resultado"]
+    def rivales(self):
+        return {parsear(h)[2] for h in self.historial} - {0}
 
-            if resultado == "1-0":
-                jugadores[blancas]["puntos"] += 1
-            elif resultado == "0-1":
-                jugadores[negras]["puntos"] += 1
-            elif resultado == "0.5-0.5":
-                jugadores[blancas]["puntos"] += 0.5
-                jugadores[negras]["puntos"] += 0.5
+    def colores(self):
+        return "".join(parsear(h)[1] for h in self.historial)
 
-    return jugadores
 
-def emparejar(jugadores):
-    orden = sorted(jugadores, key=lambda n: (-jugadores[n]["puntos"], n))
+def clave(j):
+    return (-j.puntos, -j.buchholz, -j.cortado, -j.vict_negras, j.ranking_inicial)
 
-    libre = None
-    if len(orden) % 2 != 0:
-        for n in reversed(orden):
-            if jugadores[n]["bye"] == False:
-                libre = n
-                orden.remove(n)
+
+def recalcular(jugadores):
+    for j in jugadores:
+        j.puntos = sum(parsear(h)[0] for h in j.historial)
+    pts = {j.ranking_inicial: j.puntos for j in jugadores}
+    for j in jugadores:
+        riv = [pts[parsear(h)[2]] for h in j.historial if parsear(h)[2] in pts]
+        j.buchholz = sum(riv)
+        j.cortado = sum(riv) - min(riv) if len(riv) > 1 else sum(riv)
+        j.vict_negras = sum(h.startswith("1b") for h in j.historial)
+
+
+def ruta_ronda(n):
+    return SALIDA / f"ronda_{n}_resultados.csv"
+
+
+def ruta_mesa(n):
+    return SALIDA / f"resultados_ronda_{n}_por_mesa.csv"
+
+
+def cargar_lista_ordenada():
+    ruta_ord = SALIDA / "Lista_de_jugadores_ordenado.csv"
+    try:
+        df = ol.ordenar_jugadores() if hasattr(ol, "ordenar_jugadores") else pd.read_csv(ruta_ord)
+        if df is None or df.empty:
+            return None
+        return [
+            Jugador(
+                ranking_inicial=int(f["ranking_inicial"]) if "ranking_inicial" in f and pd.notna(f["ranking_inicial"]) else i,
+                nombres=str(f["nombres"]).strip(),
+                apellidos=str(f["apellidos"]).strip(),
+                federacion=str(f["federacion"]).strip() if "federacion" in f and pd.notna(f["federacion"]) else "",
+                elo=int(f["elo"]),
+                sexo=(str(f["sexo"]).strip() or " ")[0] if "sexo" in f and pd.notna(f["sexo"]) else " ",
+                anio_nacimiento=int(f["anio_nacimiento"]) if "anio_nacimiento" in f and pd.notna(f["anio_nacimiento"]) else 0,
+            )
+            for i, (_, f) in enumerate(df.iterrows(), 1)
+        ]
+    except Exception as exc:
+        print(f"Error al cargar lista ordenada: {exc}")
+        return None
+
+
+def cargar_ronda(n):
+    try:
+        with ruta_ronda(n).open(newline="", encoding="utf-8-sig") as f:
+            lector = csv.DictReader(f)
+            cols = [c for c in lector.fieldnames if c.startswith("ronda_")]
+            jugadores = [
+                Jugador(
+                    ranking_inicial=int(r["ranking_inicial"]),
+                    nombres=r["nombres"], apellidos=r["apellidos"],
+                    federacion=r.get("federacion", ""), elo=int(r["elo"]),
+                    sexo=(r.get("sexo", "").strip() or " ")[0],
+                    anio_nacimiento=int(r.get("anio_nacimiento", 0) or 0),
+                    historial=[r[c].strip() for c in cols if r[c].strip()],
+                )
+                for r in lector
+            ]
+        recalcular(jugadores)
+        return jugadores
+    except Exception:
+        print(f"Error: no se pudo leer '{ruta_ronda(n)}'.")
+        return None
+
+
+def guardar_ronda(n, jugadores):
+    with ruta_ronda(n).open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["ranking_inicial", "nombres", "apellidos", "federacion", "elo", "sexo",
+                    "anio_nacimiento", "puntos"] + [f"ronda_{r}" for r in range(1, n + 1)] +
+                   ["desempate_buchholz", "desempate_buchholz_cortado", "victorias_negras"])
+        for j in jugadores:
+            hist = j.historial + [""] * (n - len(j.historial))
+            w.writerow([j.ranking_inicial, j.nombres, j.apellidos, j.federacion, j.elo, j.sexo,
+                        j.anio_nacimiento, f"{j.puntos:g}", *hist,
+                        f"{j.buchholz:g}", f"{j.cortado:g}", j.vict_negras])
+
+
+def guardar_mesa(n, registros, bye_info=None):
+    SALIDA.mkdir(parents=True, exist_ok=True)
+    with ruta_mesa(n).open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["Mesa", "No. B", "Jugador (Blancas)", "ELO B", "Pts. B",
+                    "Resultado", "Pts. N", "Jugador (Negras)", "ELO N", "No. N"])
+        for m in registros:
+            b, ng = m["b"], m["ng"]
+            w.writerow([m["mesa"], b.ranking_inicial, f"{b.apellidos}, {b.nombres}", b.elo,
+                        f"{m['pts_b']:g}", m["res"], f"{m['pts_n']:g}",
+                        f"{ng.apellidos}, {ng.nombres}", ng.elo, ng.ranking_inicial])
+        if bye_info:
+            jb, pts_b = bye_info
+            w.writerow([len(registros) + 1, jb.ranking_inicial, f"{jb.apellidos}, {jb.nombres}",
+                        jb.elo, f"{pts_b:g}", "BYE", "", "", "", ""])
+
+
+def blancas_para_j1(j1, j2):
+    c1, c2 = j1.colores(), j2.colores()
+
+    def racha(col, ch):
+        n = 1
+        for x in reversed(col):
+            if x == ch:
+                n += 1
+            else:
                 break
+        return n
 
-    parejas = []
-    while len(orden) > 0:
-        primero = orden.pop(0)
-
-        segundo = None
-        for n in orden:
-            if n not in jugadores[primero]["rivales"]:
-                segundo = n
-                break
-
-        if segundo is None:
-            segundo = orden[0]
-
-        orden.remove(segundo)
-        parejas.append((primero, segundo))
-
-    return parejas, libre
-
-def asignar_colores(jugadores, a, b):
-    color_a = jugadores[a]["colores"][-1:]
-    color_b = jugadores[b]["colores"][-1:]
-
-    if color_a == "N" and color_b != "N":
-        return a, b
-    elif color_a == "B" and color_b != "B":
-        return b, a
-    else:
-        return random.choice([(a, b), (b, a)])
-
-def generar_ronda(ultima_ronda):
-    jugadores = leer_rondas(ultima_ronda)
-    parejas, libre = emparejar(jugadores)
-
-    lista = pd.read_csv("output/Lista_de_jugadores_ordenado.csv")
-    filas = []
-
-    for mesa, (a, b) in enumerate(parejas, start=1):
-        blancas, negras = asignar_colores(jugadores, a, b)
-        jugador_b = lista.iloc[blancas - 1]
-        jugador_n = lista.iloc[negras - 1]
-
-        filas.append({
-            "Mesa": mesa,
-            "No. B": blancas,
-            "Jugador (Blancas)": jugador_b["apellidos"] + ", " + jugador_b["nombres"],
-            "ELO B": jugador_b["elo"],
-            "Pts. B": jugadores[blancas]["puntos"],
-            "Resultado": "",
-            "Pts. N": jugadores[negras]["puntos"],
-            "Jugador (Negras)": jugador_n["apellidos"] + ", " + jugador_n["nombres"],
-            "ELO N": jugador_n["elo"],
-            "No. N": negras
-        })
-
-    if libre is not None:
-        jugador = lista.iloc[libre - 1]
-
-        filas.append({
-            "Mesa": len(parejas) + 1,
-            "No. B": libre,
-            "Jugador (Blancas)": jugador["apellidos"] + ", " + jugador["nombres"],
-            "ELO B": jugador["elo"],
-            "Pts. B": jugadores[libre]["puntos"],
-            "Resultado": "",
-            "Pts. N": "",
-            "Jugador (Negras)": "",
-            "ELO N": "",
-            "No. N": ""
-        })
-
-    nueva = pd.DataFrame(filas)
-    nueva.to_csv(f"output/ronda_{ultima_ronda + 1}_resultados.csv", index=False)
-
-#Ordenar lista inicial de jugadores por rating
-
-Lista_ordenada = ol.ordenar_jugadores()
-
-#Designar primera ronda
-
-Cantidad_jugadores = len(Lista_ordenada)
+    if racha(c1, "w") >= 3 or racha(c2, "b") >= 3:
+        return False
+    if racha(c1, "b") >= 3 or racha(c2, "w") >= 3:
+        return True
+    alt1 = (c1[-1] == "b") if c1 else None
+    alt2 = (c2[-1] == "w") if c2 else None
+    if alt1 is not None and alt2 is not None and alt1 != alt2:
+        return alt1
+    d1, d2 = c1.count("w") - c1.count("b"), c2.count("w") - c2.count("b")
+    return (d1 < d2) if d1 != d2 else (j1.ranking_inicial % 2 != 0)
 
 
-Lista_dividida = Cantidad_jugadores // 2
-
-grupo1 = Lista_ordenada.iloc[:Lista_dividida]       #Se dividen los jugadores en dos grupos
-grupo2 = Lista_ordenada.iloc[Lista_dividida:]       #El grupo 1 tiene los jugadores con mayor elo y el grupo 2 los de menor elo     
-
-while True:                  #Se solicita al usuario que ingrese el color inicial de los jugadores del grupo 1 (blancas o negras)
-    color_inicial = input("Ingrese el color inicial de los jugadores del grupo 1 (B/N): ").upper()
-    
-    if color_inicial in ["B", "N"]:
-        break               #Rompe el bucle si el color ingresado es válido
-    else:
-        print("Color inválido. Ingrese 'B' para blancas o 'N' para negras.")
-
-parejas = []    
-
-for Numero_mesa, ((pos1, jugador1), (pos2, jugador2)) in enumerate(zip(grupo1.iterrows(), grupo2.iterrows()), start=1):
-
-    if Numero_mesa % 2 != 0:        #alterna color en cada mesa
-        color1 = color_inicial
-    else:
-        color1 = "N" if color_inicial == "B" else "B"
-
-    color2 = "N" if color1 == "B" else "B" #el segundo jugador recibe el color opuesto al primero
-
-    if color1 == "B":
-        jugador_blancas = jugador1
-        jugador_negras = jugador2
-        posicion_blancas = pos1
-        posicion_negras = pos2
-    else:                                         #identifica el color de los jugadores y asigna las variables correspondientes
-        jugador_blancas = jugador2
-        jugador_negras = jugador1
-        posicion_blancas = pos2
-        posicion_negras = pos1
-
-    pareja = {
-        "Mesa": Numero_mesa,
-        "No. B": posicion_blancas + 1,
-        "Jugador (Blancas)": jugador_blancas["apellidos"] + ", " + jugador_blancas["nombres"],
-        "ELO B": jugador_blancas["elo"],
-        "Pts. B": "",
-        "Resultado": "",
-        "Pts. N": "",
-        "Jugador (Negras)": jugador_negras["apellidos"] + ", " + jugador_negras["nombres"],
-        "ELO N": jugador_negras["elo"],
-        "No. N": posicion_negras + 1
-    }
-    parejas.append(pareja)
-
-    if Cantidad_jugadores % 2 != 0 and Numero_mesa == Lista_dividida:  #Si hay un número impar de jugadores, el último jugador del grupo 1 queda sin pareja
-        pareja = {
-            "Mesa": Numero_mesa + 1,
-            "No. B": posicion_blancas + 1,
-            "Jugador (Blancas)": jugador_blancas["apellidos"] + ", " + jugador_blancas["nombres"],
-            "ELO B": jugador_blancas["elo"],
-            "Pts. B": "",
-            "Resultado": "",
-            "Pts. N": "",
-            "Jugador (Negras)": "",
-            "ELO N": "",
-            "No. N": ""
-        }
-        parejas.append(pareja)
+def buscar_parejas(lista):
+    if not lista:
+        return []
+    j1, resto = lista[0], lista[1:]
+    for j2 in resto:
+        if j2.ranking_inicial not in j1.rivales():
+            sub = buscar_parejas([x for x in resto if x is not j2])
+            if sub is not None:
+                return [(j1, j2)] + sub
+    return None
 
 
-Ronda_1 = pd.DataFrame(parejas, columns=["Mesa", "No. B", "Jugador (Blancas)", "ELO B", "Pts. B", "Resultado", "Pts. N", "Jugador (Negras)", "ELO N", "No. N"])
-if not os.path.exists("output/ronda_1_resultados.csv"):
-    Ronda_1.to_csv("output/ronda_1_resultados.csv", index=False)
+def emparejar(jugadores, ronda):
+    activos = sorted(jugadores, key=clave)
+    bye = None
+    if len(activos) % 2:
+        bye = next((j for j in reversed(activos) if "BYE" not in j.historial), activos[-1])
+        activos = [j for j in activos if j is not bye]
+    if ronda == 1:
+        mitad = len(activos) // 2
+        arriba_b = random.random() < 0.5
+        mesas = [(activos[i], activos[i + mitad]) if (i % 2 == 0) == arriba_b
+                 else (activos[i + mitad], activos[i]) for i in range(mitad)]
+        return mesas, bye
+    parejas = buscar_parejas(activos)
+    if parejas is None:
+        print("Aviso: no se pueden evitar todas las repeticiones; algunas parejas repiten rival.")
+        parejas = list(zip(activos[::2], activos[1::2]))
+    return [(a, b) if blancas_para_j1(a, b) else (b, a) for a, b in parejas], bye
 
-for ronda in range(1, 11):
-    siguiente = f"output/ronda_{ronda + 1}_resultados.csv"
-    if os.path.exists(siguiente):
-        continue
 
+def encabezado(titulo):
+    print("\n" + "=" * ANCHO + "\n" + titulo.center(ANCHO) + "\n" + "=" * ANCHO)
+
+
+def pedir_entero(texto, minimo):
     while True:
-        input(f"Llena los resultados de la ronda {ronda}, guarda y presiona Enter...")
-        tabla = pd.read_csv(f"output/ronda_{ronda}_resultados.csv")
-        partidas = tabla[tabla["No. N"].notna()]
+        try:
+            n = int(input(texto))
+            if n >= minimo:
+                return n
+        except ValueError:
+            pass
+        print(f"Escriba un numero entero (minimo {minimo}).")
 
-        if partidas["Resultado"].isin(["1-0", "0-1", "0.5-0.5"]).all():
-            break
-        print("Hay resultados vacíos o mal escritos.")
 
-    generar_ronda(ronda)
-    print(f"Ronda {ronda + 1} creada.")
+def preguntar_sn(texto):
+    while True:
+        r = input(f"{texto} (s/n): ").strip().lower()
+        if r in ("s", "n"):
+            return r == "s"
+        print("Responda s o n.")
+
+
+def pedir_resultado(desc):
+    while True:
+        r = input(f"{desc} -> ").strip().replace(",", ".")
+        if r in ("1", "0.5", ".5", "0"):
+            return float(r)
+        print("Resultado invalido. Escriba 1, 0.5 o 0.")
+
+
+def mostrar_emparejamientos(mesas, bye):
+    if bye:
+        print(f">>> Descanso (BYE) automatico (+1 pt): {bye.nombre()} (Rk: {bye.ranking_inicial})\n")
+    print(f"{'Mesa':<6}{'Blancas (Ptos)':<38}{'Negras (Ptos)':<38}\n" + "-" * ANCHO)
+    for n, (b, ng) in enumerate(mesas, 1):
+        print(f"{n:<6}{f'{b.nombre()} ({b.puntos:g})':<38}{f'{ng.nombre()} ({ng.puntos:g})':<38}")
+
+
+def jugar_ronda(mesas, bye):
+    simular = preguntar_sn("\nDesea simular los resultados de esta ronda?")
+    if not simular:
+        print("Resultado desde BLANCAS: 1 = ganan blancas, 0.5 = tablas, 0 = ganan negras")
+    registros = []
+    for n, (b, ng) in enumerate(mesas, 1):
+        res = random.choice([1.0, 0.5, 0.0]) if simular else pedir_resultado(f"Mesa {n}: {b.nombre()} (B) vs {ng.nombre()} (N)")
+        pb, pn = b.puntos, ng.puntos
+        b.historial.append(f"{res:g}w{ng.ranking_inicial}")
+        ng.historial.append(f"{1 - res:g}b{b.ranking_inicial}")
+        registros.append({"mesa": n, "b": b, "ng": ng, "res": marcador(res), "pts_b": pb, "pts_n": pn})
+    bye_info = None
+    if bye:
+        bye_info = (bye, bye.puntos)
+        bye.historial.append("BYE")
+    return registros, bye_info
+
+
+def mostrar_tabla_final(lista):
+    encabezado("TABLA DE POSICIONES FINAL (TOP 25)")
+    print(f"{'Pos':<5}{'Nombres':<22}{'Apellidos':<24}{'Puntos':<7}{'Buchholz':<12}{'Cortado':<10}{'Vict.Neg':<8}\n" + "-" * ANCHO)
+    for i, j in enumerate(lista[:25], 1):
+        print(f"{i:<5}{j.nombres:<22}{j.apellidos:<24}{j.puntos:<7g}{j.buchholz:<12g}{j.cortado:<10g}{j.vict_negras:<8}")
+    if len(lista) > 25:
+        print("\n... [Mostrando los primeros 25 puestos; la lista completa esta en el CSV] ...")
+
+
+def mostrar_premios(lista):
+    encabezado("PREMIACIONES Y RECONOCIMIENTOS")
+    for titulo, j in zip(["1er Puesto (Campeon):", "2do Puesto:", "3er Puesto:"], lista):
+        print(f" {titulo:<22}{j.nombre()} ({j.puntos:g} pts)")
+    mujer = next((j for j in lista if j.sexo.upper() == "F"), None)
+    sub20 = next((j for j in lista if j.anio_nacimiento and ANIO_ACTUAL - j.anio_nacimiento < 20), None)
+    sub2600 = next((j for j in lista if j.elo < 2600), None)
+    print(f" {'Mejor Jugadora:':<22}" + (f"{mujer.nombre()} ({mujer.puntos:g} pts)" if mujer else "No hubo competidoras femeninas registradas."))
+    print(f" {'Mejor Sub-20:':<22}" + (f"{sub20.nombre()} (Edad: {ANIO_ACTUAL - sub20.anio_nacimiento}, {sub20.puntos:g} pts)" if sub20 else "No hubo jugadores menores de 20 anios."))
+    print(f" {'Mejor Sub-2600:':<22}" + (f"{sub2600.nombre()} (Elo: {sub2600.elo}, {sub2600.puntos:g} pts)" if sub2600 else "No hubo jugadores con Elo menor a 2600."))
+
+
+def main():
+    ultima = pedir_entero("Ultima ronda ya disputada (0 = torneo nuevo): ", 0)
+    jugadores = cargar_lista_ordenada() if ultima == 0 else cargar_ronda(ultima)
+    if not jugadores or len(jugadores) < 2:
+        return print("Error: se necesitan al menos 2 jugadores.")
+    total = pedir_entero("Cantidad total de rondas del torneo: ", ultima + 1)
+
+    ronda = ultima
+    while ronda < total:
+        ronda += 1
+        encabezado(f"GESTOR SUIZO - EMPAREJAMIENTOS RONDA {ronda} de {total}")
+        mesas, bye = emparejar(jugadores, ronda)
+        mostrar_emparejamientos(mesas, bye)
+        registros, bye_info = jugar_ronda(mesas, bye)
+        recalcular(jugadores)
+        jugadores.sort(key=clave)
+        guardar_ronda(ronda, jugadores)
+        guardar_mesa(ronda, registros, bye_info)
+        print(f"\nArchivo generado: {ruta_ronda(ronda)}\nArchivo de mesas generado: {ruta_mesa(ronda)}")
+        if ronda < total:
+            if not preguntar_sn(f"\nContinuar con la ronda {ronda + 1} de {total}?"):
+                break
+            jugadores = cargar_ronda(ronda)
+            if jugadores is None:
+                break
+
+    recalcular(jugadores)
+    jugadores.sort(key=clave)
+    mostrar_tabla_final(jugadores)
+    mostrar_premios(jugadores)
+    print(f"\nTodos los registros y desempates finales estan guardados en: {ruta_ronda(ronda)}")
+
+
+if __name__ == "__main__":
+    main()
