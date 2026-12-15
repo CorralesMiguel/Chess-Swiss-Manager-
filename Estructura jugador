@@ -39,3 +39,4 @@ class Jugador:
                 if "b" in h:
                     return "b"
         return " "
+
