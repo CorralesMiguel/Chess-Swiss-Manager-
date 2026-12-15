@@ -15,7 +15,7 @@ ANCHO = 84
 
 
 def parsear(anotacion):
-    """'1w16' -> (1.0, 'w', 16); 'BYE' -> (1.0, '', 0)."""
+    """'1w16' -> (1.0, 'w', 16); 'BYE' -> (1.0, '', 0).""" #Estructura de la cadena de caracteres en caso de un BYE
     if anotacion == "BYE":
         return 1.0, "", 0
     sep = "w" if "w" in anotacion else "b"
@@ -23,11 +23,17 @@ def parsear(anotacion):
     return float(anotacion[:i]), anotacion[i], int(anotacion[i + 1:])
 
 
-def marcador(res):
-    return "1-0" if res == 1.0 else ("0.5-0.5" if res == 0.5 else "0-1")
+def marcador(res): #Formato del resultado para la tabla de resultados por mesa
+    if res == 1.0:
+        return "1-0"
+    if res == 0.5:
+        return "0.5-0.5"
+    if res == 0.0:
+        return "0-1"
+    raise ValueError(f"Resultado invalido: {res}")
 
 
-@dataclass
+@dataclass #Decorador de Python para dar estructura a los datos por jugador
 class Jugador:
     ranking_inicial: int = 0
     nombres: str = ""
@@ -43,20 +49,20 @@ class Jugador:
     vict_negras: int = 0
 
     def nombre(self):
-        return f"{self.nombres} {self.apellidos}".strip()
+        return f"{self.nombres} {self.apellidos}".strip() #Encadena los nombres con los apellidos de cada jugador
 
     def rivales(self):
-        return {parsear(h)[2] for h in self.historial} - {0}
+        return {parsear(h)[2] for h in self.historial} - {0} #Recorre la cadena de datos extrayendo el ranking inicial de los rivales
 
     def colores(self):
-        return "".join(parsear(h)[1] for h in self.historial)
+        return "".join(parsear(h)[1] for h in self.historial) #Recorre la cadena de datos extrayendo el historial del color de piezas jugado
 
 
 def clave(j):
-    return (-j.puntos, -j.buchholz, -j.cortado, -j.vict_negras, j.ranking_inicial)
+    return (-j.puntos, -j.buchholz, -j.cortado, -j.vict_negras, j.ranking_inicial) #Ordena los jugadores que tenga un mismo puntaje gracias al sistema de desempates
 
 
-def recalcular(jugadores):
+def recalcular(jugadores): #Recalcula los diferentes sistemas de desempates
     for j in jugadores:
         j.puntos = sum(parsear(h)[0] for h in j.historial)
     pts = {j.ranking_inicial: j.puntos for j in jugadores}
@@ -67,15 +73,15 @@ def recalcular(jugadores):
         j.vict_negras = sum(h.startswith("1b") for h in j.historial)
 
 
-def ruta_ronda(n):
+def ruta_ronda(n): #Crea y nombra la ruta de los archivos de salida
     return SALIDA / f"ronda_{n}_resultados.csv"
 
 
-def ruta_mesa(n):
+def ruta_mesa(n): #Crea y nombra la ruta de los archivos de salida
     return SALIDA / f"resultados_ronda_{n}_por_mesa.csv"
 
 
-def cargar_lista_ordenada():
+def cargar_lista_ordenada(): #Obtiene la lista ordenada con pandas y crea la lista de Jugador
     ruta_ord = SALIDA / "Lista_de_jugadores_ordenado.csv"
     try:
         df = ol.ordenar_jugadores() if hasattr(ol, "ordenar_jugadores") else pd.read_csv(ruta_ord)
@@ -98,7 +104,7 @@ def cargar_lista_ordenada():
         return None
 
 
-def cargar_ronda(n):
+def cargar_ronda(n): #Carga el CSV de la ronda n, reconstruye 'jugadores' con su historial y recalcula estadísticas
     try:
         with ruta_ronda(n).open(newline="", encoding="utf-8-sig") as f:
             lector = csv.DictReader(f)
@@ -121,7 +127,7 @@ def cargar_ronda(n):
         return None
 
 
-def guardar_ronda(n, jugadores):
+def guardar_ronda(n, jugadores): #Exporta al CSV de la ronda n los datos, puntos, historial por ronda y desempates de cada jugador
     with ruta_ronda(n).open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["ranking_inicial", "nombres", "apellidos", "federacion", "elo", "sexo",
@@ -134,7 +140,7 @@ def guardar_ronda(n, jugadores):
                         f"{j.buchholz:g}", f"{j.cortado:g}", j.vict_negras])
 
 
-def guardar_mesa(n, registros, bye_info=None):
+def guardar_mesa(n, registros, bye_info=None): #Guarda en CSV los emparejamientos, marcadores por mesa y el descanso (BYE) de la ronda n
     SALIDA.mkdir(parents=True, exist_ok=True)
     with ruta_mesa(n).open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -150,44 +156,105 @@ def guardar_mesa(n, registros, bye_info=None):
             w.writerow([len(registros) + 1, jb.ranking_inicial, f"{jb.apellidos}, {jb.nombres}",
                         jb.elo, f"{pts_b:g}", "BYE", "", "", "", ""])
 
+def solicitar_total_rondas(ultima, jugadores):  #Valida el rango de rondas según jugadores (máx. 13), sugiere impar y devuelve el total
+    n_jugadores = len(jugadores)
+    max_posibles = min(13, n_jugadores - 1)
+    min_rondas = ultima + 1
 
-def blancas_para_j1(j1, j2):
-    c1, c2 = j1.colores(), j2.colores()
+    if max_posibles < min_rondas:
+        print(
+            f"No es posible disputar más rondas con {n_jugadores} jugadores "
+            f"(máximo permitido {max_posibles}, siguiente ronda necesaria {min_rondas})."
+        )
+        return None
 
-    def racha(col, ch):
-        n = 1
-        for x in reversed(col):
-            if x == ch:
-                n += 1
+    while True:
+        total = pedir_entero(
+            f"Cantidad total de rondas ({min_rondas} a {max_posibles}, con {n_jugadores} jugadores): ",
+            min_rondas,
+        )
+        if total > max_posibles:
+            print(f"Con {n_jugadores} jugadores y límite de 13 rondas, el máximo permitido es {max_posibles}.")
+            continue
+
+        if total % 2 == 0:
+            sugerida = total + 1 if total + 1 <= max_posibles else (total - 1 if total - 1 >= min_rondas else None)
+            if sugerida is not None:
+                if preguntar_sn(f"Se prefiere un número impar de rondas. ¿Usar {sugerida} en lugar de {total}?"):
+                    total = sugerida
             else:
-                break
-        return n
+                print("Aviso: no hay un número impar dentro del rango permitido; se usará el valor ingresado.")
+        return total
 
-    if racha(c1, "w") >= 3 or racha(c2, "b") >= 3:
+def racha_actual(col):  # Devuelve el último color jugado y su racha consecutiva actual
+    if not col:
+        return "", 0
+    ultimo = col[-1]
+    cnt = 0
+    for c in reversed(col):
+        if c == ultimo:
+            cnt += 1
+        else:
+            break
+    return ultimo, cnt
+
+
+def color_preferido(j):  # Indica si el jugador prefiere blancas (True), negras (False) o es neutral (None)
+    col = j.colores()
+    if not col:
+        return None
+    ultimo, racha = racha_actual(col)
+    if ultimo == "w" and racha >= 2:
         return False
-    if racha(c1, "b") >= 3 or racha(c2, "w") >= 3:
+    if ultimo == "b" and racha >= 2:
         return True
-    alt1 = (c1[-1] == "b") if c1 else None
-    alt2 = (c2[-1] == "w") if c2 else None
-    if alt1 is not None and alt2 is not None and alt1 != alt2:
-        return alt1
+    if ultimo == "w":
+        return False
+    if ultimo == "b":
+        return True
+    return None
+
+
+def colores_compatibles(j1, j2):  # Comprueba si dos jugadores tienen preferencias de color complementarias o neutrales
+    p1, p2 = color_preferido(j1), color_preferido(j2)
+    if p1 is None or p2 is None:
+        return True
+    return p1 != p2
+
+
+def blancas_para_j1(j1, j2):  # Decide si j1 lleva blancas usando preferencias de color y balance histórico
+    p1, p2 = color_preferido(j1), color_preferido(j2)
+    if p1 is not None and p1 != p2:
+        return p1
+    c1, c2 = j1.colores(), j2.colores()
     d1, d2 = c1.count("w") - c1.count("b"), c2.count("w") - c2.count("b")
     return (d1 < d2) if d1 != d2 else (j1.ranking_inicial % 2 != 0)
 
 
-def buscar_parejas(lista):
+def buscar_parejas(lista, estricto=True): #Con ayuda de las anteriores 3 subfunciones, busca el rival mas adeacuado para mantener la alternancia de colores
     if not lista:
         return []
+
     j1, resto = lista[0], lista[1:]
+
     for j2 in resto:
-        if j2.ranking_inicial not in j1.rivales():
-            sub = buscar_parejas([x for x in resto if x is not j2])
-            if sub is not None:
-                return [(j1, j2)] + sub
+        if j2.ranking_inicial in j1.rivales():
+            continue
+        if estricto and not colores_compatibles(j1, j2):
+            continue
+
+        sub = buscar_parejas([x for x in resto if x is not j2], estricto=estricto)
+        if sub is not None:
+            return [(j1, j2)] + sub
+
+    # Si en modo estricto no hubo combinación válida, reintenta relajando colores
+    if estricto:
+        return buscar_parejas(lista, estricto=False)
+
     return None
 
 
-def emparejar(jugadores, ronda):
+def emparejar(jugadores, ronda): #Ordena jugadores, asigna BYE si hay número impar y genera las mesas de la ronda (mitad vs mitad en ronda 1 o suizo con colores en siguientes)
     activos = sorted(jugadores, key=clave)
     bye = None
     if len(activos) % 2:
@@ -206,11 +273,11 @@ def emparejar(jugadores, ronda):
     return [(a, b) if blancas_para_j1(a, b) else (b, a) for a, b in parejas], bye
 
 
-def encabezado(titulo):
+def encabezado(titulo): #Imprime la lineas horizontale de los titulos
     print("\n" + "=" * ANCHO + "\n" + titulo.center(ANCHO) + "\n" + "=" * ANCHO)
 
 
-def pedir_entero(texto, minimo):
+def pedir_entero(texto, minimo): #Solicita al usuario un numero entero positivo 
     while True:
         try:
             n = int(input(texto))
@@ -221,7 +288,7 @@ def pedir_entero(texto, minimo):
         print(f"Escriba un numero entero (minimo {minimo}).")
 
 
-def preguntar_sn(texto):
+def preguntar_sn(texto): #Solicita al usuario confirmar si desea o no continuar
     while True:
         r = input(f"{texto} (s/n): ").strip().lower()
         if r in ("s", "n"):
@@ -229,7 +296,7 @@ def preguntar_sn(texto):
         print("Responda s o n.")
 
 
-def pedir_resultado(desc):
+def pedir_resultado(desc): #Solicita al usuario el resultado en la mesa a evaluar, 1 para victoria con piezas blancas, 0.5 para empate o 0 para victoria de piezas negras
     while True:
         r = input(f"{desc} -> ").strip().replace(",", ".")
         if r in ("1", "0.5", ".5", "0"):
@@ -237,7 +304,7 @@ def pedir_resultado(desc):
         print("Resultado invalido. Escriba 1, 0.5 o 0.")
 
 
-def mostrar_emparejamientos(mesas, bye):
+def mostrar_emparejamientos(mesas, bye): #Imprime en consola el jugador con BYE (si aplica) y la tabla formateada de mesas con blancas, negras y puntos
     if bye:
         print(f">>> Descanso (BYE) automatico (+1 pt): {bye.nombre()} (Rk: {bye.ranking_inicial})\n")
     print(f"{'Mesa':<6}{'Blancas (Ptos)':<38}{'Negras (Ptos)':<38}\n" + "-" * ANCHO)
@@ -245,7 +312,7 @@ def mostrar_emparejamientos(mesas, bye):
         print(f"{n:<6}{f'{b.nombre()} ({b.puntos:g})':<38}{f'{ng.nombre()} ({ng.puntos:g})':<38}")
 
 
-def jugar_ronda(mesas, bye):
+def jugar_ronda(mesas, bye): #Algoritmo para simular los resultados de cada mesa, registra el historial de partidas y BYE, y devuelve los registros de la ronda
     simular = preguntar_sn("\nDesea simular los resultados de esta ronda?")
     if not simular:
         print("Resultado desde BLANCAS: 1 = ganan blancas, 0.5 = tablas, 0 = ganan negras")
@@ -263,7 +330,7 @@ def jugar_ronda(mesas, bye):
     return registros, bye_info
 
 
-def mostrar_tabla_final(lista):
+def mostrar_tabla_final(lista): #Imprime en consola el top 25 tras finalizar la ultima ronda, o en caso que el usuario no desee continuar. Imprimira el top 25 hasta la ultima ronda disputada
     encabezado("TABLA DE POSICIONES FINAL (TOP 25)")
     print(f"{'Pos':<5}{'Nombres':<22}{'Apellidos':<24}{'Puntos':<7}{'Buchholz':<12}{'Cortado':<10}{'Vict.Neg':<8}\n" + "-" * ANCHO)
     for i, j in enumerate(lista[:25], 1):
@@ -272,7 +339,7 @@ def mostrar_tabla_final(lista):
         print("\n... [Mostrando los primeros 25 puestos; la lista completa esta en el CSV] ...")
 
 
-def mostrar_premios(lista):
+def mostrar_premios(lista): #Imprime el cuadro de ganadores, correspodiente al podio, la mejor jugadora, el mejor sub-20 y mejor sub-2600
     encabezado("PREMIACIONES Y RECONOCIMIENTOS")
     for titulo, j in zip(["1er Puesto (Campeon):", "2do Puesto:", "3er Puesto:"], lista):
         print(f" {titulo:<22}{j.nombre()} ({j.puntos:g} pts)")
@@ -284,15 +351,17 @@ def mostrar_premios(lista):
     print(f" {'Mejor Sub-2600:':<22}" + (f"{sub2600.nombre()} (Elo: {sub2600.elo}, {sub2600.puntos:g} pts)" if sub2600 else "No hubo jugadores con Elo menor a 2600."))
 
 
-def main():
+def main(): #Inicia un torneo nuevo o retoma desde la última ronda disputada, valida que haya al menos 2 jugadores y solicita el total de rondas
     ultima = pedir_entero("Ultima ronda ya disputada (0 = torneo nuevo): ", 0)
     jugadores = cargar_lista_ordenada() if ultima == 0 else cargar_ronda(ultima)
     if not jugadores or len(jugadores) < 2:
         return print("Error: se necesitan al menos 2 jugadores.")
-    total = pedir_entero("Cantidad total de rondas del torneo: ", ultima + 1)
+    total = solicitar_total_rondas(ultima, jugadores)
+    if total is None:
+        return
 
     ronda = ultima
-    while ronda < total:
+    while ronda < total: #Ciclo que empareja, juega, recalcula puntajes/desempates y guarda resultados de cada ronda desde la siguiente a la última disputada hasta el total
         ronda += 1
         encabezado(f"GESTOR SUIZO - EMPAREJAMIENTOS RONDA {ronda} de {total}")
         mesas, bye = emparejar(jugadores, ronda)

@@ -1,129 +1,17 @@
 Mesa,No. B,Jugador (Blancas),ELO B,Pts. B,Resultado,Pts. N,Jugador (Negras),ELO N,No. N
-1,4,"Sindarov, Javokhir",2782,1,0-1,1,"Wei, Yi",2761,8
-2,18,"Nihal, Sarin",2720,1,0.5-0.5,1,"Erdogmus, Yagiz Kaan",2719,20
-3,38,"Radjabov, Teimour",2689,1,1-0,1,"Martirosyan, Haik M.",2669,48
-4,52,"Leko, Peter",2663,1,0-1,1,"Anton Guijarro, David",2661,56
-5,68,"Grandelius, Nils",2651,1,1-0,1,"Robson, Ray",2649,70
-6,72,"Matlakov, Maxim",2647,1,0.5-0.5,1,"Ponomariov, Ruslan",2643,76
-7,80,"Vallejo Pons, Francisco",2639,1,0.5-0.5,1,"Gelfand, Boris",2629,90
-8,96,"Gledura, Benjamin",2623,1,1-0,1,"Christiansen, Johan-Sebastian",2621,98
-9,100,"Idani, Pouya",2619,1,0-1,1,"Durarbayli, Vasif",2615,104
-10,110,"Cheparinov, Ivan",2609,1,1-0,1,"Parligras, Mircea-Emilian",2605,114
-11,118,"Piorun, Kacper",2601,1,0-1,1,"Rodriguez Vila, Andres",2592,128
-12,129,"Mareco, Sandro",2591,1,0-1,1,"Supi, Luis Paulo",2585,135
-13,141,"Cordova, Emilio",2579,1,0.5-0.5,1,"Iturrizaga Bonelli, Eduardo",2575,145
-14,159,"Cubas, Jose Fernando",2561,1,0-1,1,"Cuartas, Jaime",2552,171
-15,175,"Can, Emre",2548,1,0.5-0.5,1,"Tan, Zhongyi",2540,185
-16,187,"Ivic, Velimir",2538,1,1-0,1,"Markus, Robert",2536,189
-17,191,"Perunovic, Milos",2534,1,1-0,1,"Assaubayeva, Bibisara",2525,201
-18,205,"Sutovsky, Emil",2521,1,1-0,1,"Fawzy, Adham",2516,211
-19,219,"Ghazarian, Kirk",2509,1,0.5-0.5,1,"Hansen, Eric",2506,223
-20,227,"Rodrigue-Lemieux, Shawn",2503,1,0.5-0.5,1,"Jones, Gawain",2499,231
-21,235,"Short, Nigel",2496,1,1-0,1,"Royal, Shreyas",2492,239
-22,247,"Yip, Carissa",2469,1,0.5-0.5,1,"Mammadzada, Gunay",2448,253
-23,255,"Kosteniuk, Alexandra",2440,1,1-0,1,"Caruana, Fabiano",2783,3
-24,9,"Keymer, Vincent",2761,1,1-0,1,"Abdusattorov, Nodirbek",2772,5
-25,21,"Nepomniachtchi, Ian",2719,1,1-0,1,"Dominguez Perez, Leinier",2732,15
-26,33,"Topalov, Veselin",2695,1,0.5-0.5,1,"Mamedyarov, Shakhriyar",2709,27
-27,55,"Deac, Bogdan-Daniel",2661,1,0-1,1,"Eljanov, Pavel",2665,49
-28,69,"Bu, Xiangzhi",2650,1,0-1,1,"Grischuk, Alexander",2652,67
-29,75,"Saric, Ivan",2644,1,1-0,1,"Sargsyan, Shant",2648,71
-30,81,"Sargissian, Gabriel",2638,1,0.5-0.5,1,"Bjerre, Jonas Buhl",2640,79
-31,97,"Tari, Aryan",2622,1,1-0,1,"Moussard, Jules",2626,93
-32,105,"Safarli, Eltaj",2614,1,0-1,1,"Mamedov, Rauf",2618,101
-33,113,"Lupulescu, Constantin",2606,1,0-1,1,"Jobava, Baadur",2610,109
-34,123,"Hou, Yifan",2596,1,1-0,1,"Gumularz, Szymon",2598,121
-35,138,"Vasquez Schroeder, Rodrigo",2582,1,0.5-0.5,1,"Fier, Alexandr",2586,134
-36,154,"Almeida Quintana, Omar",2566,1,0-1,1,"Gonzalez Zamora, Juan Carlos",2570,150
-37,162,"Avila Pavas, Santiago",2559,1,0-1,1,"Bachmann, Axel",2562,158
-38,174,"Sanal, Vahap",2549,1,1-0,1,"Ruiz Castillo, Joshua",2557,164
-39,186,"Palac, Mladen",2539,1,1-0,1,"Brkic, Ante",2542,182
-40,192,"Budisavljevic, Luka",2533,1,0-1,1,"Ivanisevic, Ivan",2535,190
-41,206,"Boruchovsky, Avital",2520,1,0-1,1,"Nikolov, Momchil",2531,194
-42,220,"Hardaway, Brewington",2508,1,0.5-0.5,1,"Yoo, Christopher",2511,216
-43,230,"Kovalyov, Anton",2500,1,1-0,1,"Guo, Arthur",2507,222
-44,244,"Deshmukh, Divya",2488,1,0-1,1,"Sadler, Matthew",2497,234
-45,254,"Abdumalik, Zhansaya",2445,1,0-1,1,"Lee, Alice",2454,252
-46,2,"Nakamura, Hikaru",2792,0.5,0.5-0.5,0.5,"Giri, Anish",2747,11
-47,12,"Erigaisi, Arjun",2746,0.5,0-1,0.5,"Anand, Viswanathan",2739,14
-48,16,"Le, Quang Liem",2732,0.5,0-1,0.5,"Tabatabaei, M. Amin",2720,19
-49,24,"Van Foreest, Jorden",2715,0.5,0.5-0.5,0.5,"Rapport, Richard",2718,23
-50,28,"Vachier-Lagrave, Maxime",2707,0.5,0-1,0.5,"Andreikin, Dmitry",2714,25
-51,32,"Niemann, Hans Moke",2697,0.5,0-1,0.5,"Maghsoodloo, Parham",2705,29
-52,37,"Fedoseev, Vladimir",2691,0.5,1-0,0.5,"Vidit, Santosh Gujrathi",2693,35
-53,40,"Sevian, Samuel",2684,0.5,0-1,0.5,"Liang, Awonder",2685,39
-54,42,"Pranav, Venkatesh",2679,0.5,0.5-0.5,0.5,"Esipenko, Andrey",2683,41
-55,44,"Aravindh, Chithambaram",2673,0.5,0-1,0.5,"Pranesh, Munirethinam",2673,45
-56,50,"Howell, David W L",2665,0.5,1-0,0.5,"Murzin, Volodar",2663,51
-57,60,"Oparin, Grigoriy",2656,0.5,0-1,0.5,"Vitiugov, Nikita",2663,53
-58,74,"Svane, Rasmus",2645,0.5,0-1,0.5,"Dubov, Daniil",2654,65
-59,82,"Donchenko, Alexander",2637,0.5,1-0,0.5,"Warmerdam, Max",2635,84
-60,86,"Narayanan, S.L.",2633,0.5,0.5-0.5,0.5,"Mishra, Abhimanyu",2634,85
-61,89,"Kamsky, Gata",2630,0.5,0-1,0.5,"Sadhwani, Raunak",2632,87
-62,108,"Suyarov, Mukhammadzokhid",2611,0.5,0-1,0.5,"Shevchenko, Kirill",2607,112
-63,117,"Laznicka, Viktor",2602,0.5,0-1,0.5,"Navara, David",2604,115
-64,120,"Teclaf, Pawel",2599,0.5,0-1,0.5,"Kollars, Dmitrij",2597,122
-65,139,"Granda Zuniga, Julio",2581,0.5,1-0,0.5,"Pichot, Alan",2590,130
-66,142,"Cruz, Cristhian",2578,0.5,0-1,0.5,"Cori, Jorge",2580,140
-67,147,"Chigaev, Maksim",2573,0.5,0.5-0.5,0.5,"Illescas Cordoba, Miguel",2576,144
-68,151,"Albornoz Cabrera, Carlos Daniel",2569,0.5,1-0,0.5,"Quesada Perez, Luis Ernesto",2568,152
-69,153,"Quesada Perez, Yasser",2567,0.5,0.5-0.5,0.5,"Quesada Perez, Yuniesky",2564,156
-70,157,"Delgado Ramirez, Neuris",2563,0.5,0-1,0.5,"Barrientos, Sergio",2560,160
-71,163,"Valderrama Quiceno, Esteban",2558,0.5,0-1,0.5,"Rios, Cristhian Camilo",2556,165
-72,167,"Garcia Pantoja, Roberto",2554,0.5,0-1,0.5,"Sanchez, Sebastian Felipe",2553,168
-73,169,"Ju, Wenjun",2553,0.5,1-0,0.5,"Lei, Tingjie",2552,170
-74,173,"Yilmaz, Mustafa",2550,0.5,0.5-0.5,0.5,"Escobar Forero, Alder",2551,172
-75,179,"Goryachkina, Aleksandra",2545,0.5,1-0,0.5,"Tomashevsky, Evgeny",2545,178
-76,181,"Kadric, Denis",2543,0.5,1-0,0.5,"Indjic, Aleksandar",2537,188
-77,193,"Georgiev, Kiril",2532,0.5,0.5-0.5,0.5,"Rodshtein, Maxim",2524,202
-78,212,"Bellahcene, Bilel",2515,0.5,0-1,0.5,"Amin, Bassem",2517,210
-79,213,"Solomon, Kenny",2514,0.5,0-1,0.5,"Cawdery, Daniel",2513,214
-80,215,"Woodward, Andrew",2512,0.5,0.5-0.5,0.5,"Jacobson, Brandon",2510,217
-81,240,"Rameshbabu, Vaishali",2492,0.5,1-0,0.5,"Haria, Ravi",2495,236
-82,243,"Hebden, Mark",2489,0.5,0.5-0.5,0.5,"Dronavalli, Harika",2482,245
-83,250,"Paehtz, Elisabeth",2458,0.5,0-1,0.5,"Khademalsharieh, Sarasadat",2465,248
-84,6,"So, Wesley",2771,0,0.5-0.5,0,"Carlsen, Magnus",2823,1
-85,10,"Firouzja, Alireza",2757,0,1-0,0,"Praggnanandhaa, Rameshbabu",2763,7
-86,17,"Ding, Liren",2723,0,0-1,0,"Duda, Jan-Krzysztof",2741,13
-87,22,"Aronian, Levon",2719,0,0-1,0,"Gukesh, Dommaraju",2710,26
-88,30,"Yu, Yangyi",2705,0,1-0,0,"Yakubboev, Nodirbek",2701,31
-89,34,"Wang, Hao",2694,0,0.5-0.5,0,"Suleymanli, Aydin",2692,36
-90,46,"Bluebaum, Matthias",2671,0,1-0,0,"Sarana, Alexey",2679,43
-91,54,"Muradli, Mahammad",2662,0,1-0,0,"Xiong, Jeffery",2671,47
-92,58,"Karthikeyan, Murali",2658,0,0.5-0.5,0,"Harikrishna, Pentala",2659,57
-93,61,"Kasimdzhanov, Rustam",2655,0,1-0,0,"Svane, Frederik",2657,59
-94,62,"Martinez Alcantara, Jose Eduardo",2654,0,0-1,0,"Wojtaszek, Radoslaw",2654,63
-95,64,"Morozevich, Alexander",2654,0,0.5-0.5,0,"Artemiev, Vladislav",2653,66
-96,77,"Korobov, Anton",2642,0,0-1,0,"Shankland, Samuel",2646,73
-97,78,"Bacrot, Etienne",2641,0,0-1,0,"Gurel, Ediz",2636,83
-98,88,"Ivanchuk, Vasyl",2631,0,0-1,0,"Shirov, Alexei",2628,91
-99,92,"Adams, Michael",2627,0,0.5-0.5,0,"Fressinet, Laurent",2625,94
-100,99,"Daneshvar, Bardiya",2620,0,0.5-0.5,0,"L'Ami, Erwin",2624,95
-101,102,"Abasov, Nijat",2617,0,0-1,0,"Guseinov, Gadir",2616,103
-102,106,"Vokhidov, Shamsiddin",2613,0,1-0,0,"Vakhidov, Jakhongir",2612,107
-103,116,"Nguyen, Thai Dai Van",2603,0,1-0,0,"Naiditsch, Arkadi",2608,111
-104,124,"Huschenbeth, Niclas",2596,0,1-0,0,"Bartel, Mateusz",2600,119
-105,126,"Fridman, Daniel",2594,0,0.5-0.5,0,"Nisipeanu, Liviu-Dieter",2595,125
-106,131,"Peralta, Fernando",2589,0,1-0,0,"Meier, Georg",2593,127
-107,133,"Oro, Faustino",2587,0,0-1,0,"Flores, Diego",2588,132
-108,137,"Henriquez Villagra, Cristobal",2583,0,0-1,0,"Mekhitarian, Krikor Sevag",2584,136
-109,143,"Santos Latasa, Jaime",2577,0,0-1,0,"Yuffa, Daniil",2574,146
-110,149,"Hernandez Guerrero, Gilberto",2571,0,0-1,0,"Leon Hoyos, Manuel",2572,148
-111,155,"Bruzon Batista, Lazaro",2565,0,0-1,0,"Zhu, Jiner",2559,161
-112,176,"Solak, Dragan",2547,0,0-1,0,"Zapata, Alonso",2555,166
-113,177,"Ipatov, Alexander",2546,0,0-1,0,"Petrov, Nikita",2544,180
-114,183,"Bosiocic, Marin",2541,0,0.5-0.5,0,"Kozul, Zdenko",2540,184
-115,195,"Petrov, Martin",2530,0,0-1,0,"Banikas, Hristos",2529,196
-116,197,"Papaioannou, Ioannis",2528,0,0-1,0,"Mastrovasilis, Dimitrios",2527,198
-117,199,"Kourkoulos-Arditis, Stamatis",2526,0,0.5-0.5,0,"Postny, Evgeny",2525,200
-118,203,"Nabaty, Tamir",2523,0,0.5-0.5,0,"Smirin, Ilia",2522,204
-119,207,"Kobo, Ori",2519,0,0-1,0,"Muzychuk, Anna",2518,208
-120,209,"Adly, Ahmed",2518,0,0-1,0,"Muzychuk, Mariya",2510,218
-121,221,"Humpy, Koneru",2508,0,0.5-0.5,0,"Hambleton, Aman",2505,224
-122,225,"Lagno, Kateryna",2505,0,1-0,0,"Preotu, Razvan",2504,226
-123,229,"Noritsyn, Nikolay",2501,0,0.5-0.5,0,"Bareev, Evgeny",2502,228
-124,233,"Dzagnidze, Nana",2498,0,0.5-0.5,0,"McShane, Luke",2498,232
-125,237,"Fernandez, Daniel",2494,0,0-1,0,"Ghasi, Ameet",2493,238
-126,241,"D'Costa, Lorin",2491,0,1-0,0,"Arkell, Keith",2490,242
-127,249,"Batsiashvili, Nino",2461,0,1-0,0,"Shuvalova, Polina",2475,246
-128,251,"Kashlinskaya, Alina",2456,0,0-1,0,"Krush, Irina",2393,256
+1,2,"Nakamura, Hikaru",2792,1,1-0,1,"Duda, Jan-Krzysztof",2741,13
+2,19,"Tabatabaei, M. Amin",2720,1,0.5-0.5,1,"Aronian, Levon",2719,20
+3,23,"Rapport, Richard",2718,1,0.5-0.5,1,"Nepomniachtchi, Ian",2719,22
+4,25,"Andreikin, Dmitry",2714,1,0.5-0.5,1,"Gukesh, Dommaraju",2710,26
+5,8,"Keymer, Vincent",2761,0.5,1-0,0.5,"Carlsen, Magnus",2823,1
+6,12,"Erigaisi, Arjun",2746,0.5,1-0,0.5,"Abdusattorov, Nodirbek",2772,5
+7,14,"Anand, Viswanathan",2739,0.5,1-0,0.5,"Giri, Anish",2747,11
+8,16,"Le, Quang Liem",2732,0.5,0.5-0.5,0.5,"Dominguez Perez, Leinier",2732,15
+9,17,"Ding, Liren",2723,0.5,1-0,0.5,"Van Foreest, Jorden",2715,24
+10,21,"Erdogmus, Yagiz Kaan",2719,0.5,0.5-0.5,0.5,"Vachier-Lagrave, Maxime",2707,28
+11,27,"Mamedyarov, Shakhriyar",2709,0.5,0-1,0.5,"Yu, Yangyi",2705,30
+12,31,"Yakubboev, Nodirbek",2701,0.5,0.5-0.5,0.5,"Niemann, Hans Moke",2697,32
+13,4,"Sindarov, Javokhir",2782,0,1-0,0,"Caruana, Fabiano",2783,3
+14,6,"So, Wesley",2771,0,0-1,0,"Praggnanandhaa, Rameshbabu",2763,7
+15,10,"Firouzja, Alireza",2757,0,1-0,0,"Wei, Yi",2761,9
+16,29,"Maghsoodloo, Parham",2705,0,0.5-0.5,0,"Nihal, Sarin",2720,18

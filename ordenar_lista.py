@@ -3,7 +3,7 @@ import pandas as pd
 
 
 def ordenar_jugadores():
-    ruta_entrada = Path("input/Lista_de_jugadores_256.csv")
+    ruta_entrada = Path("input/Lista_de_jugadores_32.csv")
     carpeta_salida = Path("output")
     ruta_salida = carpeta_salida / "Lista_de_jugadores_ordenado.csv"
 
